@@ -1,0 +1,143 @@
+Create a complete Python project titled:
+
+"Social Media & Web Analytics Dashboard"
+
+This must be a simple, beginner-friendly analytics dashboard using:
+
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- CSV dataset (no database, no Flask)
+
+----------------------------------------
+PROJECT REQUIREMENTS
+----------------------------------------
+
+1) DATASET GENERATION
+
+Automatically generate a synthetic dataset file named:
+
+analytics_data.csv
+
+Dataset must contain at least 800 rows.
+
+Columns required:
+- date (spanning 90 days)
+- user_id
+- session_id
+- source_medium (Organic Search, Direct, Social, Referral, Paid Search)
+- country (India, USA, UK, Canada, Australia)
+- device_category (Mobile, Desktop, Tablet)
+- page_path (/home, /product, /blog, /checkout)
+- is_new_user (0 or 1)
+- conversions (0 or 1)
+- engagement_time (random between 30 and 600 seconds)
+
+Save this dataset automatically when the project runs.
+
+----------------------------------------
+2) DASHBOARD SCRIPT
+----------------------------------------
+
+Create a file:
+dashboard.py
+
+When executed using:
+python dashboard.py
+
+It should:
+
+----------------------------------------
+A) FILTER CONTROLS
+----------------------------------------
+At the top of the script include variables:
+
+start_date = "2025-01-01"
+end_date = "2025-03-31"
+traffic_source = None   # Optional filter (example: "Organic Search")
+
+Apply filters before generating metrics and charts.
+
+----------------------------------------
+B) OVERVIEW SECTION (Print KPIs)
+----------------------------------------
+Print clearly formatted:
+
+- Total Users
+- Total Sessions
+- Total Conversions
+- Engagement Rate (%) 
+- Conversion Rate (%)
+
+Engagement Rate = sessions with engagement_time > 200 / total sessions
+Conversion Rate = total conversions / total sessions
+
+----------------------------------------
+C) TRAFFIC ANALYSIS
+----------------------------------------
+Generate charts:
+
+1. Users by Source/Medium (Bar Chart)
+2. New vs Returning Users (Pie Chart)
+3. Top Countries (Bar Chart)
+
+----------------------------------------
+D) BEHAVIOUR ANALYSIS
+----------------------------------------
+Generate charts:
+
+1. Top Pages (Bar Chart)
+2. Device Category Performance (Bar Chart)
+3. Average Engagement Time by Page
+
+----------------------------------------
+E) CONVERSION ANALYSIS
+----------------------------------------
+Generate charts:
+
+1. Conversions by Channel (Bar Chart)
+2. Daily Conversion Rate Trend (Line Chart)
+
+----------------------------------------
+3) INSIGHT REPORT
+----------------------------------------
+
+Automatically generate a file:
+
+Insight_Report.txt
+
+This file must include:
+
+- Overview insights
+- Traffic insights
+- Behaviour insights
+- Conversion insights
+- 5 Business recommendations
+
+Make the insights realistic based on generated data.
+
+----------------------------------------
+4) CODE REQUIREMENTS
+----------------------------------------
+
+- Use functions for each section
+- Comment the code clearly
+- Keep structure clean and readable
+- Ensure it runs with:
+
+pip install pandas matplotlib seaborn
+python dashboard.py
+
+----------------------------------------
+5) PROJECT STRUCTURE
+----------------------------------------
+
+The project should contain:
+
+- dashboard.py
+- analytics_data.csv (auto generated)
+- Insight_Report.txt
+- requirements.txt
+
+Make the project fully runnable and submission-ready for a university assignment in Social Media & Web Analytics.

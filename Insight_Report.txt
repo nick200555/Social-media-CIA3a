@@ -1,0 +1,35 @@
+SOCIAL MEDIA & WEB ANALYTICS DASHBOARD - INSIGHT REPORT
+=======================================================
+Date Range: 2025-01-01 to 2025-03-31
+Traffic Source Filter: All
+
+OVERVIEW INSIGHTS
+-----------------
+- The platform saw 756 unique users generating 789 total sessions.
+- Overall conversion rate stands at 16.73%, with 132 total conversions recorded.
+- Engagement rate is 70.85%, indicating healthy interaction levels from users.
+
+TRAFFIC INSIGHTS
+----------------
+- The top-performing traffic source for conversions was 'Referral'.
+- Most of the user base originates from India.
+- There is a balanced mix of new vs returning users, though specific campaigns should target increasing retention.
+
+BEHAVIOUR INSIGHTS
+------------------
+- The most visited page is '/product', which naturally draws the highest traffic volume.
+- Users primarily access the site via Tablet devices, highlighting the need to optimize for this platform.
+- Average engagement time varies by page, with product/checkout pages generally demanding more focus.
+
+CONVERSION INSIGHTS
+-------------------
+- Channel effectiveness varies, with 'Referral' driving the most significant volume of conversions.
+- The daily conversion rate fluctuates, indicating potential impacts from external factors (e.g., weekends vs weekdays or specific campaigns).
+
+5 BUSINESS RECOMMENDATIONS
+--------------------------
+1. Allocate more marketing budget to 'Referral' as it yields the highest number of conversions.
+2. Since Tablet is the dominant device category, ensure all pages (especially '/product') are fully optimized for this experience.
+3. Launch localized campaigns targeting users in India to capitalize on the strong existing user base.
+4. Improve the content or layout on pages with the lowest average engagement time to keep users interested longer.
+5. Analyze the specific dates with peak conversion rates to replicate the success of any campaigns or events that occurred on those days.

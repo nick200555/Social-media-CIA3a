@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Media &amp; Web Analytics Dashboard</title>
+    <meta name="description" content="Interactive social media and web analytics dashboard with traffic, behaviour, and conversion analysis." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <style>
+        /* ── Reset & Base ───────────────────────────────────── */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --bg: hsl(222, 47%, 6%);
+            --card-bg: hsl(222, 40%, 9%);
+            --card-border: hsl(217, 30%, 14%);
+            --foreground: hsl(210, 20%, 95%);
+            --muted: hsl(215, 15%, 55%);
+            --primary: hsl(217, 91%, 60%);
+            --primary-dim: hsl(217, 91%, 60%, 0.10);
+            --grid-line: hsl(217, 30%, 16%);
+            --radius: 0.75rem;
+            --shadow: 0 2px 6px -1px rgba(0,0,0,0.3), 0 1px 3px -1px rgba(0,0,0,0.25);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--foreground);
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.5;
+        }
+
+        /* ── Layout ─────────────────────────────────────────── */
+        .container { max-width: 1280px; margin: 0 auto; padding: 1.5rem 1rem; }
+        @media (min-width: 640px) { .container { padding: 1.5rem 1.5rem; } }
+        @media (min-width: 1024px) { .container { padding: 1.5rem 2rem; } }
+
+        /* ── Animations ─────────────────────────────────────── */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .animate { animation: fadeInUp 0.5s ease-out forwards; opacity: 0; }
+
+        /* ── Header ─────────────────────────────────────────── */
+        .header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 2rem; }
+        .header-icon {
+            height: 2.5rem; width: 2.5rem; border-radius: 0.75rem;
+            background: linear-gradient(135deg, var(--primary), hsl(217, 91%, 60%, 0.6));
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 4px 12px rgba(59,130,246,0.25);
+            flex-shrink: 0;
+        }
+        .header-icon svg { width: 1.25rem; height: 1.25rem; color: #fff; }
+        .header h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; color: #fff; }
+        .header p  { font-size: 0.8rem; color: var(--muted); margin-top: 0.1rem; }
+
+        /* ── KPI Grid ───────────────────────────────────────── */
+        .kpi-grid {
+            display: grid; gap: 1rem; margin-bottom: 0.5rem;
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @media (min-width: 640px) { .kpi-grid { grid-template-columns: repeat(3, 1fr); } }
+        @media (min-width: 1024px) { .kpi-grid { grid-template-columns: repeat(5, 1fr); } }
+
+        /* ── Card ────────────────────────────────────────────── */
+        .card {
+            background: var(--card-bg); border: 1px solid var(--card-border);
+            border-radius: var(--radius); box-shadow: var(--shadow);
+            overflow: hidden; position: relative; transition: border-color 0.3s;
+        }
+        .card:hover { border-color: hsl(217, 30%, 20%); }
+
+        .kpi-card { padding: 1.25rem; }
+        .kpi-label {
+            font-size: 0.65rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.06em; color: var(--muted); display: flex;
+            align-items: center; justify-content: space-between; margin-bottom: 0.75rem;
+        }
+        .kpi-icon {
+            height: 2rem; width: 2rem; border-radius: 0.5rem;
+            background: var(--primary-dim); display: flex;
+            align-items: center; justify-content: center;
+        }
+        .kpi-icon svg { width: 1rem; height: 1rem; color: var(--primary); }
+        .kpi-value { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; }
+        .kpi-suffix { font-size: 1.1rem; font-weight: 600; color: var(--muted); margin-left: 2px; }
+
+        /* ── Section Header ──────────────────────────────────── */
+        .section-header {
+            display: flex; align-items: center; gap: 0.625rem;
+            margin-bottom: 1rem; margin-top: 2rem;
+        }
+        .section-icon {
+            height: 2rem; width: 2rem; border-radius: 0.5rem;
+            background: var(--primary-dim); display: flex;
+            align-items: center; justify-content: center;
+        }
+        .section-icon svg { width: 1rem; height: 1rem; color: var(--primary); }
+        .section-header h2 { font-size: 1.125rem; font-weight: 600; letter-spacing: -0.01em; color: #fff; }
+
+        /* ── Chart Grids ─────────────────────────────────────── */
+        .grid-3 { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+        @media (min-width: 1024px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+        .grid-2 { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+        @media (min-width: 1024px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
+
+        /* ── Chart Card ──────────────────────────────────────── */
+        .chart-card-header {
+            padding: 1rem 1.25rem 0.5rem;
+            font-size: 0.8rem; font-weight: 500; color: var(--muted);
+        }
+        .chart-card-body { padding: 0 1.25rem 1rem; position: relative; }
+        .chart-card-body canvas { width: 100% !important; }
+
+        /* ── Insight Report ──────────────────────────────────── */
+        .insight-card { padding: 1.25rem; }
+        .insight-section { margin-bottom: 1.25rem; }
+        .insight-section:last-child { margin-bottom: 0; }
+        .insight-title { font-size: 0.85rem; font-weight: 600; color: var(--foreground); margin-bottom: 0.5rem; }
+        .insight-list { list-style: none; display: flex; flex-direction: column; gap: 0.375rem; }
+        .insight-item {
+            font-size: 0.85rem; color: var(--muted); display: flex;
+            align-items: flex-start; gap: 0.5rem;
+        }
+        .insight-dot {
+            margin-top: 0.45rem; height: 0.375rem; width: 0.375rem;
+            border-radius: 50%; background: var(--primary); flex-shrink: 0;
+        }
+
+        /* ── Loading Skeleton ────────────────────────────────── */
+        @keyframes shimmer {
+            0%   { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .skeleton {
+            border-radius: var(--radius);
+            background: linear-gradient(90deg, hsl(217,25%,14%) 25%, hsl(215,15%,55%,0.08) 50%, hsl(217,25%,14%) 75%);
+            background-size: 200% 100%; animation: shimmer 1.5s infinite;
+        }
+        #loading { display: flex; flex-direction: column; gap: 1rem; }
+        .skel-title { height: 2rem; width: 20rem; }
+        .skel-sub { height: 1rem; width: 12rem; }
+        .skel-kpi-grid { display: grid; gap: 1rem; grid-template-columns: repeat(5, 1fr); margin-top: 1rem; }
+        .skel-kpi { height: 6rem; }
+        .skel-chart-grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); margin-top: 1.5rem; }
+        .skel-chart { height: 18rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Loading skeleton -->
+        <div id="loading">
+            <div class="skeleton skel-title"></div>
+            <div class="skeleton skel-sub"></div>
+            <div class="skel-kpi-grid">
+                <div class="skeleton skel-kpi"></div><div class="skeleton skel-kpi"></div>
+                <div class="skeleton skel-kpi"></div><div class="skeleton skel-kpi"></div>
+                <div class="skeleton skel-kpi"></div>
+            </div>
+            <div class="skel-chart-grid">
+                <div class="skeleton skel-chart"></div><div class="skeleton skel-chart"></div>
+                <div class="skeleton skel-chart"></div>
+            </div>
+        </div>
+
+        <!-- Dashboard (hidden until data loads) -->
+        <div id="dashboard" style="display:none">
+            <!-- Header -->
+            <div class="header animate">
+                <div class="header-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </div>
+                <div>
+                    <h1>Social Media &amp; Web Analytics</h1>
+                    <p>Jan 1, 2025 – Mar 31, 2025 · All Traffic Sources</p>
+                </div>
+            </div>
+
+            <!-- KPI Cards -->
+            <div class="kpi-grid" id="kpi-grid"></div>
+
+            <!-- Traffic Analysis -->
+            <div class="section-header animate" style="animation-delay:280ms">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <h2>Traffic Analysis</h2>
+            </div>
+            <div class="grid-3">
+                <div class="card animate" style="animation-delay:300ms">
+                    <div class="chart-card-header">Users by Source / Medium</div>
+                    <div class="chart-card-body"><canvas id="chart-users-source"></canvas></div>
+                </div>
+                <div class="card animate" style="animation-delay:350ms">
+                    <div class="chart-card-header">New vs Returning Users</div>
+                    <div class="chart-card-body"><canvas id="chart-new-returning"></canvas></div>
+                </div>
+                <div class="card animate" style="animation-delay:400ms">
+                    <div class="chart-card-header">Top Countries</div>
+                    <div class="chart-card-body"><canvas id="chart-countries"></canvas></div>
+                </div>
+            </div>
+
+            <!-- Behaviour Analysis -->
+            <div class="section-header animate" style="animation-delay:430ms">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <h2>Behaviour Analysis</h2>
+            </div>
+            <div class="grid-3">
+                <div class="card animate" style="animation-delay:450ms">
+                    <div class="chart-card-header">Top Pages</div>
+                    <div class="chart-card-body"><canvas id="chart-pages"></canvas></div>
+                </div>
+                <div class="card animate" style="animation-delay:500ms">
+                    <div class="chart-card-header">Device Category</div>
+                    <div class="chart-card-body"><canvas id="chart-devices"></canvas></div>
+                </div>
+                <div class="card animate" style="animation-delay:550ms">
+                    <div class="chart-card-header">Avg Engagement Time by Page</div>
+                    <div class="chart-card-body"><canvas id="chart-engagement"></canvas></div>
+                </div>
+            </div>
+
+            <!-- Conversion Analysis -->
+            <div class="section-header animate" style="animation-delay:580ms">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                </div>
+                <h2>Conversion Analysis</h2>
+            </div>
+            <div class="grid-2">
+                <div class="card animate" style="animation-delay:600ms">
+                    <div class="chart-card-header">Conversions by Channel</div>
+                    <div class="chart-card-body"><canvas id="chart-conv-channel"></canvas></div>
+                </div>
+                <div class="card animate" style="animation-delay:650ms">
+                    <div class="chart-card-header">Daily Conversion Rate Trend</div>
+                    <div class="chart-card-body"><canvas id="chart-conv-trend"></canvas></div>
+                </div>
+            </div>
+
+            <!-- Insight Report -->
+            <div class="section-header animate" style="animation-delay:680ms">
+                <div class="section-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                </div>
+                <h2>Insight Report</h2>
+            </div>
+            <div class="card animate" style="animation-delay:700ms; margin-bottom:2rem;">
+                <div class="insight-card" id="insight-report"></div>
+            </div>
+        </div>
+    </div>
+
+<script>
+// ─── Chart.js Global Defaults ───────────────────────────────
+Chart.defaults.color = 'hsl(215, 15%, 55%)';
+Chart.defaults.font.family = "'Inter', sans-serif";
+Chart.defaults.font.size = 11;
+Chart.defaults.plugins.legend.display = false;
+Chart.defaults.plugins.tooltip.backgroundColor = 'hsl(222, 40%, 9%)';
+Chart.defaults.plugins.tooltip.borderColor = 'hsl(217, 30%, 14%)';
+Chart.defaults.plugins.tooltip.borderWidth = 1;
+Chart.defaults.plugins.tooltip.titleFont = { size: 11, weight: '500' };
+Chart.defaults.plugins.tooltip.bodyFont = { size: 12, weight: '600' };
+Chart.defaults.plugins.tooltip.padding = 10;
+Chart.defaults.plugins.tooltip.cornerRadius = 8;
+Chart.defaults.scale.grid = { color: 'hsl(217, 30%, 16%)' };
+Chart.defaults.scale.border = { display: false };
+
+const COLORS = [
+    'hsl(217, 91%, 60%)',
+    'hsl(160, 84%, 39%)',
+    'hsl(43, 96%, 56%)',
+    'hsl(280, 67%, 60%)',
+    'hsl(0, 72%, 56%)',
+];
+const PIE_COLORS = ['hsl(217, 91%, 60%)', 'hsl(160, 84%, 39%)'];
+
+// ─── CSV Parsing ────────────────────────────────────────────
+function parseCSV(text) {
+    const lines = text.trim().split('\n');
+    const headers = lines[0].split(',');
+    return lines.slice(1).map(line => {
+        const vals = line.split(',');
+        const row = {};
+        headers.forEach((h, i) => {
+            if (h === 'is_new_user' || h === 'conversions' || h === 'engagement_time') {
+                row[h] = parseInt(vals[i], 10);
+            } else {
+                row[h] = vals[i];
+            }
+        });
+        return row;
+    });
+}
+
+// ─── KPI Computation ────────────────────────────────────────
+function computeKPIs(data) {
+    const uniqueUsers = new Set(data.map(r => r.user_id)).size;
+    const uniqueSessions = new Set(data.map(r => r.session_id)).size;
+    const totalConversions = data.reduce((s, r) => s + r.conversions, 0);
+    const engagedSessions = new Set(
+        data.filter(r => r.engagement_time > 200).map(r => r.session_id)
+    ).size;
+    const engagementRate = uniqueSessions > 0 ? (engagedSessions / uniqueSessions) * 100 : 0;
+    const conversionRate = uniqueSessions > 0 ? (totalConversions / uniqueSessions) * 100 : 0;
+    return {
+        totalUsers: uniqueUsers,
+        totalSessions: uniqueSessions,
+        totalConversions,
+        engagementRate: Math.round(engagementRate * 100) / 100,
+        conversionRate: Math.round(conversionRate * 100) / 100,
+    };
+}
+
+// ─── Chart Data Computation ─────────────────────────────────
+function computeCharts(data) {
+    // Users by Source/Medium
+    const srcMap = new Map();
+    data.forEach(r => {
+        if (!srcMap.has(r.source_medium)) srcMap.set(r.source_medium, new Set());
+        srcMap.get(r.source_medium).add(r.user_id);
+    });
+    const usersBySource = [...srcMap.entries()]
+        .map(([name, users]) => ({ name, value: users.size }))
+        .sort((a, b) => b.value - a.value);
+
+    // New vs Returning
+    const userNewMap = new Map();
+    data.forEach(r => {
+        const cur = userNewMap.get(r.user_id) || 0;
+        userNewMap.set(r.user_id, Math.max(cur, r.is_new_user));
+    });
+    let newU = 0, retU = 0;
+    userNewMap.forEach(v => { if (v === 1) newU++; else retU++; });
+    const newVsReturning = [{ name: 'New', value: newU }, { name: 'Returning', value: retU }];
+
+    // Top Countries
+    const cntMap = new Map();
+    data.forEach(r => {
+        if (!cntMap.has(r.country)) cntMap.set(r.country, new Set());
+        cntMap.get(r.country).add(r.user_id);
+    });
+    const topCountries = [...cntMap.entries()]
+        .map(([name, users]) => ({ name, value: users.size }))
+        .sort((a, b) => b.value - a.value);
+
+    // Top Pages
+    const pgMap = new Map();
+    data.forEach(r => pgMap.set(r.page_path, (pgMap.get(r.page_path) || 0) + 1));
+    const topPages = [...pgMap.entries()]
+        .map(([name, value]) => ({ name, value }))
+        .sort((a, b) => b.value - a.value);
+
+    // Device Category
+    const devMap = new Map();
+    data.forEach(r => devMap.set(r.device_category, (devMap.get(r.device_category) || 0) + 1));
+    const deviceCategory = [...devMap.entries()]
+        .map(([name, value]) => ({ name, value }))
+        .sort((a, b) => b.value - a.value);
+
+    // Avg Engagement by Page
+    const engMap = new Map();
+    data.forEach(r => {
+        const e = engMap.get(r.page_path) || { sum: 0, count: 0 };
+        e.sum += r.engagement_time; e.count++;
+        engMap.set(r.page_path, e);
+    });
+    const avgEngagementByPage = [...engMap.entries()]
+        .map(([name, { sum, count }]) => ({ name, value: Math.round(sum / count) }))
+        .sort((a, b) => b.value - a.value);
+
+    // Conversions by Channel
+    const convMap = new Map();
+    data.forEach(r => convMap.set(r.source_medium, (convMap.get(r.source_medium) || 0) + r.conversions));
+    const conversionsByChannel = [...convMap.entries()]
+        .map(([name, value]) => ({ name, value }))
+        .sort((a, b) => b.value - a.value);
+
+    // Daily Conversion Rate
+    const dayMap = new Map();
+    data.forEach(r => {
+        const e = dayMap.get(r.date) || { conversions: 0, sessions: 0 };
+        e.conversions += r.conversions; e.sessions++;
+        dayMap.set(r.date, e);
+    });
+    const dailyConversionRate = [...dayMap.entries()]
+        .map(([date, { conversions, sessions }]) => ({
+            date, rate: Math.round((conversions / sessions) * 100 * 100) / 100
+        }))
+        .sort((a, b) => a.date.localeCompare(b.date));
+
+    return { usersBySource, newVsReturning, topCountries, topPages, deviceCategory, avgEngagementByPage, conversionsByChannel, dailyConversionRate };
+}
+
+// ─── SVG Icons (Feather) ────────────────────────────────────
+const ICONS = {
+    users: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+    activity: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
+    target: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
+    zap: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+    trending: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>',
+};
+
+// ─── Render Functions ───────────────────────────────────────
+function renderKPIs(kpis) {
+    const items = [
+        { title: 'Total Users', value: kpis.totalUsers.toLocaleString(), icon: ICONS.users },
+        { title: 'Sessions', value: kpis.totalSessions.toLocaleString(), icon: ICONS.activity },
+        { title: 'Conversions', value: kpis.totalConversions.toLocaleString(), icon: ICONS.target },
+        { title: 'Engagement Rate', value: kpis.engagementRate, suffix: '%', icon: ICONS.zap },
+        { title: 'Conversion Rate', value: kpis.conversionRate, suffix: '%', icon: ICONS.trending },
+    ];
+    const grid = document.getElementById('kpi-grid');
+    items.forEach((item, i) => {
+        const card = document.createElement('div');
+        card.className = 'card kpi-card animate';
+        card.style.animationDelay = `${50 + i * 50}ms`;
+        card.innerHTML = `
+            <div class="kpi-label">
+                <span>${item.title}</span>
+                <div class="kpi-icon">${item.icon}</div>
+            </div>
+            <div class="kpi-value">${item.value}${item.suffix ? `<span class="kpi-suffix">${item.suffix}</span>` : ''}</div>
+        `;
+        grid.appendChild(card);
+    });
+}
+
+function horizontalBar(canvasId, data, labelKey, valueKey, valueName) {
+    new Chart(document.getElementById(canvasId), {
+        type: 'bar',
+        data: {
+            labels: data.map(d => d[labelKey]),
+            datasets: [{
+                data: data.map(d => d[valueKey]),
+                backgroundColor: data.map((_, i) => COLORS[i % COLORS.length]),
+                borderRadius: 4,
+                barThickness: 22,
+                label: valueName,
+            }]
+        },
+        options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                x: { ticks: { font: { size: 11 } } },
+                y: { ticks: { font: { size: 11 } } }
+            },
+            plugins: { legend: { display: false } }
+        }
+    });
+}
+
+function verticalBar(canvasId, data, labelKey, valueKey, valueName) {
+    new Chart(document.getElementById(canvasId), {
+        type: 'bar',
+        data: {
+            labels: data.map(d => d[labelKey]),
+            datasets: [{
+                data: data.map(d => d[valueKey]),
+                backgroundColor: data.map((_, i) => COLORS[i % COLORS.length]),
+                borderRadius: 4,
+                barThickness: 36,
+                label: valueName,
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                x: { ticks: { font: { size: 11 } } },
+                y: { ticks: { font: { size: 11 } } }
+            },
+            plugins: { legend: { display: false } }
+        }
+    });
+}
+
+function doughnutChart(canvasId, data) {
+    new Chart(document.getElementById(canvasId), {
+        type: 'doughnut',
+        data: {
+            labels: data.map(d => d.name),
+            datasets: [{
+                data: data.map(d => d.value),
+                backgroundColor: PIE_COLORS,
+                borderWidth: 0,
+                spacing: 4,
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '60%',
+            plugins: {
+                legend: {
+                    display: true,
+                    position: 'bottom',
+                    labels: { usePointStyle: true, pointStyle: 'circle', padding: 16, font: { size: 12 } }
+                }
+            }
+        }
+    });
+}
+
+function lineChart(canvasId, data) {
+    new Chart(document.getElementById(canvasId), {
+        type: 'line',
+        data: {
+            labels: data.map(d => {
+                const p = d.date.split('-');
+                return `${p[1]}/${p[2]}`;
+            }),
+            datasets: [{
+                data: data.map(d => d.rate),
+                borderColor: 'hsl(217, 91%, 60%)',
+                borderWidth: 2,
+                pointRadius: 0,
+                pointHoverRadius: 4,
+                pointBackgroundColor: 'hsl(217, 91%, 60%)',
+                pointHoverBorderColor: 'hsl(222, 47%, 6%)',
+                pointHoverBorderWidth: 2,
+                fill: false,
+                tension: 0.3,
+                label: 'Rate',
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: {
+                x: {
+                    ticks: {
+                        font: { size: 10 },
+                        maxTicksLimit: 13,
+                    }
+                },
+                y: {
+                    ticks: {
+                        font: { size: 11 },
+                        callback: v => v + '%',
+                    }
+                }
+            },
+            plugins: {
+                legend: { display: false },
+                tooltip: {
+                    callbacks: {
+                        label: ctx => `Rate: ${ctx.parsed.y}%`,
+                        title: items => {
+                            const idx = items[0].dataIndex;
+                            const d = new Date(data[idx].date);
+                            return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+                        }
+                    }
+                }
+            }
+        }
+    });
+}
+
+function renderInsights(kpis, charts) {
+    const sections = [
+        {
+            title: 'Overview Insights',
+            items: [
+                `The platform saw ${kpis.totalUsers.toLocaleString()} unique users generating ${kpis.totalSessions.toLocaleString()} total sessions.`,
+                `Overall conversion rate stands at ${kpis.conversionRate}%, with ${kpis.totalConversions} total conversions recorded.`,
+                `Engagement rate is ${kpis.engagementRate}%, indicating healthy interaction levels from users.`,
+            ]
+        },
+        {
+            title: 'Traffic Insights',
+            items: [
+                `The top-performing traffic source for conversions is "${charts.conversionsByChannel[0]?.name}".`,
+                `Most of the user base originates from ${charts.topCountries[0]?.name}.`,
+                'There is a balanced mix of new vs returning users, though specific campaigns should target increasing retention.',
+            ]
+        },
+        {
+            title: 'Behaviour Insights',
+            items: [
+                `The most visited page is "${charts.topPages[0]?.name}", drawing the highest traffic volume.`,
+                `Users primarily access the site via ${charts.deviceCategory[0]?.name} devices.`,
+                'Average engagement time varies by page, with product/checkout pages demanding more focus.',
+            ]
+        },
+        {
+            title: 'Recommendations',
+            items: [
+                `Allocate more marketing budget to "${charts.conversionsByChannel[0]?.name}" as it yields the most conversions.`,
+                `Since ${charts.deviceCategory[0]?.name} is the dominant device, ensure all pages are optimized for this experience.`,
+                `Launch localized campaigns targeting users in ${charts.topCountries[0]?.name} to capitalize on the strong existing base.`,
+                'Improve content on pages with lowest engagement time to keep users interested longer.',
+                'Analyze peak conversion dates to replicate successful campaigns or events.',
+            ]
+        },
+    ];
+
+    const container = document.getElementById('insight-report');
+    sections.forEach(sec => {
+        const div = document.createElement('div');
+        div.className = 'insight-section';
+        div.innerHTML = `
+            <div class="insight-title">${sec.title}</div>
+            <ul class="insight-list">
+                ${sec.items.map(item => `<li class="insight-item"><span class="insight-dot"></span>${item}</li>`).join('')}
+            </ul>
+        `;
+        container.appendChild(div);
+    });
+}
+
+// ─── Main ───────────────────────────────────────────────────
+async function init() {
+    try {
+        const res = await fetch('analytics_data.csv');
+        if (!res.ok) throw new Error('Failed to load CSV');
+        const text = await res.text();
+        const rawData = parseCSV(text);
+        const kpis = computeKPIs(rawData);
+        const charts = computeCharts(rawData);
+
+        // Hide loading, show dashboard
+        document.getElementById('loading').style.display = 'none';
+        document.getElementById('dashboard').style.display = 'block';
+
+        // Render KPIs
+        renderKPIs(kpis);
+
+        // Set canvas heights
+        document.querySelectorAll('.chart-card-body').forEach(el => el.style.height = '240px');
+        // Conversion charts taller
+        document.getElementById('chart-conv-channel').parentElement.style.height = '260px';
+        document.getElementById('chart-conv-trend').parentElement.style.height = '260px';
+
+        // Traffic Analysis
+        horizontalBar('chart-users-source', charts.usersBySource, 'name', 'value', 'Users');
+        doughnutChart('chart-new-returning', charts.newVsReturning);
+        horizontalBar('chart-countries', charts.topCountries, 'name', 'value', 'Users');
+
+        // Behaviour Analysis
+        horizontalBar('chart-pages', charts.topPages, 'name', 'value', 'Views');
+        verticalBar('chart-devices', charts.deviceCategory, 'name', 'value', 'Sessions');
+        horizontalBar('chart-engagement', charts.avgEngagementByPage, 'name', 'value', 'Seconds');
+
+        // Conversion Analysis
+        horizontalBar('chart-conv-channel', charts.conversionsByChannel, 'name', 'value', 'Conversions');
+        lineChart('chart-conv-trend', charts.dailyConversionRate);
+
+        // Insight Report
+        renderInsights(kpis, charts);
+
+    } catch (err) {
+        document.getElementById('loading').innerHTML = `
+            <div class="card" style="padding:2rem;text-align:center;">
+                <p style="color:hsl(0,72%,56%);font-weight:500;">Failed to load analytics data</p>
+                <p style="color:var(--muted);font-size:0.85rem;margin-top:0.5rem;">${err.message}</p>
+            </div>
+        `;
+    }
+}
+
+init();
+</script>
+</body>
+</html>

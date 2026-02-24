@@ -1,0 +1,801 @@
+date,user_id,session_id,source_medium,country,device_category,page_path,is_new_user,conversions,engagement_time
+2024-12-31,U2557,S61505,Referral,USA,Tablet,/blog,0,1,493
+2024-12-31,U2887,S16653,Social,Australia,Mobile,/home,1,0,434
+2024-12-31,U2140,S63788,Referral,UK,Tablet,/blog,0,0,379
+2024-12-31,U7594,S60709,Direct,UK,Desktop,/blog,0,0,374
+2024-12-31,U3024,S64602,Paid Search,UK,Tablet,/product,0,0,471
+2024-12-31,U9543,S76093,Referral,USA,Mobile,/blog,1,0,181
+2024-12-31,U5342,S25435,Paid Search,USA,Desktop,/blog,0,0,588
+2024-12-31,U4920,S88964,Referral,USA,Desktop,/blog,0,0,452
+2024-12-31,U1166,S63852,Paid Search,Canada,Desktop,/product,1,0,268
+2024-12-31,U3870,S54374,Organic Search,India,Tablet,/checkout,0,0,441
+2025-01-01,U4886,S26821,Referral,India,Tablet,/product,1,0,114
+2025-01-01,U3093,S25389,Direct,India,Mobile,/checkout,0,0,470
+2025-01-01,U4626,S42096,Paid Search,Canada,Tablet,/home,0,0,298
+2025-01-01,U6439,S62171,Organic Search,UK,Tablet,/checkout,0,0,209
+2025-01-01,U3153,S82199,Referral,Canada,Mobile,/blog,1,0,53
+2025-01-01,U4683,S78614,Organic Search,USA,Desktop,/product,0,0,461
+2025-01-02,U3146,S78062,Organic Search,Canada,Desktop,/product,1,0,337
+2025-01-02,U8033,S90698,Social,Australia,Tablet,/product,0,0,444
+2025-01-02,U5557,S70899,Paid Search,Australia,Tablet,/checkout,1,0,374
+2025-01-02,U2479,S70150,Direct,Australia,Desktop,/home,1,0,149
+2025-01-02,U1920,S94058,Referral,India,Tablet,/blog,1,0,529
+2025-01-03,U4871,S85252,Paid Search,India,Tablet,/checkout,1,1,512
+2025-01-03,U2773,S32349,Organic Search,UK,Desktop,/home,1,0,128
+2025-01-03,U7041,S24764,Paid Search,Canada,Tablet,/home,1,0,304
+2025-01-03,U2288,S10679,Direct,Canada,Mobile,/blog,0,0,277
+2025-01-03,U4868,S28465,Referral,UK,Tablet,/product,1,0,409
+2025-01-03,U9355,S47409,Direct,USA,Tablet,/home,0,0,149
+2025-01-03,U9586,S28430,Direct,UK,Tablet,/blog,0,1,513
+2025-01-03,U8135,S50483,Referral,Australia,Mobile,/blog,0,0,597
+2025-01-03,U5569,S76543,Organic Search,USA,Mobile,/home,0,0,435
+2025-01-03,U2124,S13037,Social,India,Tablet,/home,1,1,160
+2025-01-03,U1470,S91006,Paid Search,USA,Mobile,/checkout,0,0,434
+2025-01-03,U3159,S98148,Referral,USA,Desktop,/checkout,0,0,599
+2025-01-04,U8450,S50988,Paid Search,Australia,Tablet,/product,1,0,121
+2025-01-04,U7565,S71487,Direct,Australia,Mobile,/product,0,0,597
+2025-01-04,U2858,S52981,Paid Search,Australia,Mobile,/checkout,0,1,274
+2025-01-04,U3290,S17852,Referral,UK,Tablet,/blog,0,0,117
+2025-01-04,U2419,S23256,Paid Search,India,Tablet,/checkout,0,0,137
+2025-01-04,U3854,S66482,Paid Search,USA,Tablet,/product,1,0,265
+2025-01-05,U3344,S71263,Social,UK,Desktop,/home,0,1,452
+2025-01-05,U9791,S84991,Referral,India,Tablet,/product,0,1,163
+2025-01-05,U1932,S35272,Direct,UK,Mobile,/blog,1,0,95
+2025-01-05,U7367,S50970,Social,India,Tablet,/product,0,0,104
+2025-01-05,U6169,S58655,Organic Search,Canada,Desktop,/home,0,0,128
+2025-01-05,U2335,S18142,Referral,India,Mobile,/blog,0,0,48
+2025-01-05,U6016,S67749,Paid Search,UK,Tablet,/home,1,0,531
+2025-01-05,U9254,S47827,Social,Canada,Mobile,/checkout,0,0,498
+2025-01-05,U6736,S78712,Organic Search,USA,Tablet,/home,0,0,406
+2025-01-05,U4846,S54589,Referral,USA,Mobile,/blog,0,0,422
+2025-01-06,U9312,S78723,Direct,Australia,Tablet,/blog,0,0,92
+2025-01-06,U7693,S77551,Social,India,Tablet,/product,1,0,283
+2025-01-06,U8432,S83516,Organic Search,UK,Tablet,/checkout,0,1,327
+2025-01-06,U5891,S14081,Paid Search,Canada,Tablet,/blog,0,0,351
+2025-01-06,U2234,S14763,Paid Search,Australia,Desktop,/home,1,0,82
+2025-01-06,U1606,S28047,Paid Search,Canada,Desktop,/checkout,0,0,253
+2025-01-06,U6992,S94076,Organic Search,Canada,Desktop,/checkout,1,1,225
+2025-01-06,U3725,S18511,Organic Search,USA,Desktop,/blog,0,1,577
+2025-01-07,U2869,S71925,Direct,UK,Tablet,/product,1,0,142
+2025-01-07,U8935,S14561,Organic Search,Australia,Mobile,/product,0,0,122
+2025-01-07,U8700,S18270,Paid Search,USA,Mobile,/product,0,0,467
+2025-01-07,U5806,S93584,Organic Search,Canada,Mobile,/blog,0,0,291
+2025-01-07,U7684,S52101,Direct,UK,Mobile,/checkout,1,0,292
+2025-01-07,U2612,S51889,Social,USA,Mobile,/blog,0,0,346
+2025-01-07,U8269,S55537,Organic Search,USA,Tablet,/blog,0,0,154
+2025-01-07,U3529,S77861,Direct,Australia,Mobile,/checkout,0,0,413
+2025-01-07,U4727,S68341,Paid Search,UK,Desktop,/product,1,1,289
+2025-01-07,U1693,S80592,Paid Search,Canada,Tablet,/checkout,1,0,434
+2025-01-08,U2388,S63138,Social,Canada,Desktop,/blog,0,0,545
+2025-01-08,U7229,S55398,Paid Search,Australia,Tablet,/product,1,0,110
+2025-01-08,U8404,S71344,Paid Search,UK,Tablet,/product,1,0,353
+2025-01-08,U2768,S26864,Paid Search,UK,Mobile,/home,0,0,550
+2025-01-08,U9702,S36342,Social,UK,Mobile,/product,1,0,194
+2025-01-08,U8438,S56244,Social,Australia,Tablet,/checkout,1,0,203
+2025-01-08,U5375,S75211,Referral,Canada,Desktop,/product,0,1,276
+2025-01-08,U4155,S72991,Paid Search,USA,Tablet,/home,1,0,340
+2025-01-08,U1046,S38199,Referral,India,Desktop,/product,0,0,299
+2025-01-08,U4681,S20494,Social,India,Tablet,/product,0,0,445
+2025-01-08,U3385,S39391,Referral,India,Mobile,/blog,1,0,334
+2025-01-08,U3634,S36144,Paid Search,UK,Mobile,/checkout,1,0,337
+2025-01-08,U3485,S20384,Paid Search,Canada,Mobile,/blog,0,0,190
+2025-01-08,U4770,S49862,Paid Search,Australia,Mobile,/blog,0,0,207
+2025-01-09,U4705,S29369,Direct,Australia,Desktop,/blog,1,0,486
+2025-01-09,U3594,S33652,Organic Search,UK,Mobile,/home,1,1,303
+2025-01-09,U8606,S63227,Referral,Canada,Desktop,/checkout,0,0,491
+2025-01-09,U2924,S48750,Paid Search,India,Tablet,/product,0,0,183
+2025-01-09,U1359,S26912,Organic Search,USA,Desktop,/product,1,0,163
+2025-01-09,U7475,S55718,Paid Search,India,Desktop,/checkout,1,0,503
+2025-01-09,U7246,S58760,Referral,USA,Desktop,/checkout,0,0,367
+2025-01-09,U7697,S40870,Paid Search,UK,Tablet,/product,0,0,207
+2025-01-09,U2747,S55156,Social,Canada,Mobile,/home,1,0,351
+2025-01-09,U1745,S75799,Referral,Australia,Tablet,/product,0,0,352
+2025-01-10,U5961,S47298,Social,Australia,Mobile,/blog,1,0,527
+2025-01-10,U7141,S57381,Direct,UK,Tablet,/blog,0,0,122
+2025-01-10,U8555,S27009,Organic Search,India,Desktop,/checkout,1,0,462
+2025-01-10,U7971,S79135,Social,India,Mobile,/checkout,1,0,131
+2025-01-10,U2684,S40437,Organic Search,Canada,Tablet,/home,1,0,50
+2025-01-10,U4138,S26341,Social,Australia,Desktop,/blog,1,0,507
+2025-01-10,U5186,S81197,Organic Search,USA,Mobile,/product,0,0,334
+2025-01-10,U3002,S86507,Social,India,Desktop,/product,1,0,51
+2025-01-10,U6460,S48462,Organic Search,India,Desktop,/blog,0,0,108
+2025-01-10,U6260,S36422,Direct,UK,Tablet,/checkout,0,1,339
+2025-01-11,U8385,S80748,Paid Search,Canada,Mobile,/checkout,0,0,478
+2025-01-11,U8342,S41348,Referral,USA,Tablet,/blog,0,1,553
+2025-01-11,U2479,S85598,Direct,Canada,Tablet,/home,1,0,302
+2025-01-11,U6761,S95929,Organic Search,India,Desktop,/product,1,0,153
+2025-01-11,U2644,S51207,Organic Search,India,Tablet,/product,1,0,249
+2025-01-11,U1043,S92831,Paid Search,India,Tablet,/product,0,0,280
+2025-01-11,U5397,S30308,Paid Search,India,Desktop,/product,0,0,213
+2025-01-12,U5837,S33850,Social,India,Mobile,/product,0,0,558
+2025-01-12,U2524,S71474,Paid Search,USA,Desktop,/home,0,1,180
+2025-01-12,U9824,S67432,Organic Search,USA,Desktop,/home,1,0,402
+2025-01-12,U2143,S19835,Referral,India,Desktop,/checkout,1,0,314
+2025-01-12,U5526,S97973,Direct,UK,Desktop,/checkout,1,0,593
+2025-01-12,U8933,S20993,Direct,India,Mobile,/blog,1,0,330
+2025-01-12,U9115,S85225,Organic Search,Canada,Mobile,/checkout,0,0,463
+2025-01-13,U5347,S27555,Direct,India,Desktop,/product,0,0,217
+2025-01-13,U3877,S90534,Paid Search,Canada,Mobile,/home,0,0,298
+2025-01-13,U4109,S52917,Referral,UK,Tablet,/blog,1,0,509
+2025-01-13,U9903,S40932,Direct,India,Mobile,/product,1,0,271
+2025-01-13,U3324,S75774,Organic Search,USA,Mobile,/blog,1,1,504
+2025-01-13,U8921,S35166,Referral,UK,Desktop,/blog,1,0,101
+2025-01-13,U8172,S18855,Organic Search,India,Desktop,/checkout,1,0,336
+2025-01-13,U6994,S94015,Organic Search,Canada,Tablet,/home,0,0,469
+2025-01-13,U6401,S86344,Organic Search,USA,Tablet,/blog,1,0,455
+2025-01-13,U8172,S22502,Direct,UK,Desktop,/checkout,1,0,456
+2025-01-13,U7797,S77499,Direct,USA,Tablet,/home,1,0,270
+2025-01-13,U9041,S79993,Organic Search,India,Mobile,/checkout,0,1,526
+2025-01-13,U7937,S58174,Referral,USA,Mobile,/blog,1,0,153
+2025-01-14,U1243,S71680,Social,UK,Desktop,/blog,1,0,480
+2025-01-14,U3973,S72722,Direct,Australia,Desktop,/product,0,0,309
+2025-01-14,U8381,S85372,Direct,UK,Tablet,/checkout,0,0,270
+2025-01-14,U5728,S12665,Social,Australia,Mobile,/product,1,0,360
+2025-01-14,U9837,S75873,Organic Search,Canada,Desktop,/checkout,0,0,440
+2025-01-14,U3506,S57526,Direct,UK,Desktop,/blog,1,1,261
+2025-01-14,U2035,S99783,Social,Australia,Desktop,/product,0,0,271
+2025-01-14,U6267,S84420,Paid Search,Australia,Tablet,/blog,1,0,324
+2025-01-14,U3827,S21368,Referral,UK,Tablet,/product,0,1,164
+2025-01-14,U8344,S84747,Referral,UK,Tablet,/product,1,0,536
+2025-01-14,U5352,S18870,Referral,India,Tablet,/blog,1,0,50
+2025-01-15,U3868,S13445,Organic Search,Canada,Tablet,/product,1,0,64
+2025-01-15,U9698,S60052,Organic Search,USA,Mobile,/checkout,0,0,167
+2025-01-15,U7062,S72701,Social,India,Tablet,/blog,1,1,111
+2025-01-15,U3463,S57127,Social,Australia,Desktop,/blog,1,1,600
+2025-01-15,U3430,S57920,Paid Search,Canada,Mobile,/blog,0,0,456
+2025-01-15,U8242,S54438,Social,India,Tablet,/product,0,0,403
+2025-01-16,U9363,S36143,Direct,India,Tablet,/home,0,1,515
+2025-01-16,U9138,S77908,Social,India,Desktop,/product,0,0,166
+2025-01-16,U5097,S94192,Direct,Canada,Mobile,/checkout,1,0,484
+2025-01-16,U8736,S68606,Paid Search,India,Desktop,/product,0,0,462
+2025-01-16,U7038,S93753,Paid Search,USA,Mobile,/checkout,1,0,250
+2025-01-16,U7744,S51365,Referral,India,Tablet,/home,1,0,582
+2025-01-16,U8048,S53652,Referral,USA,Tablet,/product,1,0,138
+2025-01-16,U9117,S50642,Direct,UK,Mobile,/blog,0,0,350
+2025-01-16,U1672,S11846,Paid Search,UK,Mobile,/home,1,0,476
+2025-01-16,U2592,S36741,Direct,Australia,Desktop,/product,1,0,247
+2025-01-17,U4289,S79924,Social,Canada,Desktop,/blog,1,1,202
+2025-01-17,U3847,S88215,Paid Search,India,Tablet,/product,1,0,451
+2025-01-17,U5871,S49472,Organic Search,India,Desktop,/home,0,0,76
+2025-01-17,U5742,S59767,Direct,Canada,Tablet,/blog,0,0,351
+2025-01-17,U9817,S73736,Social,Canada,Desktop,/home,1,0,223
+2025-01-17,U7274,S14244,Paid Search,India,Tablet,/home,0,1,287
+2025-01-17,U4232,S32946,Social,Australia,Tablet,/checkout,0,0,236
+2025-01-17,U6314,S59391,Paid Search,Australia,Mobile,/product,0,0,337
+2025-01-18,U3972,S29848,Direct,USA,Tablet,/product,1,0,125
+2025-01-18,U4674,S72973,Organic Search,India,Desktop,/checkout,0,0,397
+2025-01-18,U8381,S47762,Organic Search,India,Desktop,/home,0,0,92
+2025-01-18,U9071,S73471,Paid Search,India,Mobile,/product,0,0,361
+2025-01-19,U9221,S87569,Direct,UK,Tablet,/blog,0,0,182
+2025-01-19,U8055,S15513,Referral,UK,Tablet,/blog,1,1,221
+2025-01-19,U9004,S47346,Organic Search,India,Mobile,/home,1,0,394
+2025-01-19,U1588,S27790,Organic Search,UK,Tablet,/blog,1,1,51
+2025-01-19,U2496,S53583,Referral,UK,Tablet,/product,0,0,249
+2025-01-19,U6375,S61712,Social,India,Tablet,/home,1,0,495
+2025-01-19,U8699,S41711,Social,USA,Desktop,/blog,0,1,349
+2025-01-19,U7689,S69446,Social,Australia,Mobile,/blog,0,0,408
+2025-01-19,U7299,S43720,Paid Search,India,Tablet,/product,0,0,385
+2025-01-19,U1536,S71141,Referral,Australia,Tablet,/blog,0,0,289
+2025-01-20,U7523,S42541,Social,Australia,Desktop,/checkout,0,1,534
+2025-01-20,U9464,S57749,Referral,UK,Mobile,/product,0,0,464
+2025-01-20,U1919,S30644,Referral,USA,Desktop,/product,0,0,432
+2025-01-20,U1200,S39430,Social,USA,Desktop,/blog,1,0,211
+2025-01-20,U4559,S45058,Social,USA,Tablet,/checkout,1,1,420
+2025-01-20,U1641,S62538,Organic Search,India,Desktop,/home,0,0,330
+2025-01-20,U5853,S67340,Referral,USA,Desktop,/product,1,0,381
+2025-01-20,U7086,S92203,Organic Search,Australia,Tablet,/blog,0,0,458
+2025-01-20,U5106,S39552,Organic Search,India,Desktop,/checkout,1,0,116
+2025-01-20,U8679,S15706,Paid Search,Australia,Tablet,/checkout,1,0,132
+2025-01-20,U1339,S15811,Social,India,Mobile,/product,1,0,301
+2025-01-20,U1534,S48177,Paid Search,India,Desktop,/product,1,1,97
+2025-01-20,U5475,S73462,Paid Search,India,Desktop,/blog,1,0,140
+2025-01-21,U3068,S60615,Direct,Canada,Desktop,/home,1,0,500
+2025-01-21,U2225,S60723,Organic Search,India,Tablet,/product,0,1,145
+2025-01-21,U1982,S24366,Social,Australia,Mobile,/checkout,0,0,438
+2025-01-21,U3754,S72580,Organic Search,India,Tablet,/home,1,0,504
+2025-01-21,U8451,S72049,Direct,Canada,Tablet,/product,0,0,287
+2025-01-21,U2633,S46528,Social,USA,Tablet,/checkout,1,0,480
+2025-01-21,U6626,S66059,Paid Search,India,Desktop,/home,1,0,254
+2025-01-22,U8264,S68929,Social,Australia,Tablet,/blog,0,0,339
+2025-01-22,U4898,S80345,Paid Search,India,Mobile,/checkout,0,1,223
+2025-01-22,U4743,S77568,Paid Search,USA,Mobile,/home,1,0,521
+2025-01-22,U9691,S18163,Referral,Australia,Tablet,/blog,0,1,537
+2025-01-22,U6942,S22689,Paid Search,USA,Tablet,/blog,1,0,165
+2025-01-22,U9847,S12128,Direct,India,Desktop,/blog,1,0,377
+2025-01-23,U8056,S76683,Organic Search,Canada,Tablet,/blog,0,0,271
+2025-01-23,U7730,S30111,Social,India,Tablet,/checkout,1,0,122
+2025-01-23,U3504,S33040,Social,UK,Desktop,/product,1,0,431
+2025-01-24,U3955,S24404,Social,Canada,Tablet,/product,0,0,122
+2025-01-24,U2786,S57516,Social,USA,Desktop,/home,1,0,395
+2025-01-24,U2121,S19706,Social,UK,Tablet,/checkout,1,1,65
+2025-01-24,U2624,S72094,Organic Search,UK,Desktop,/blog,0,0,361
+2025-01-24,U4538,S61543,Direct,India,Desktop,/blog,0,0,317
+2025-01-24,U6272,S57467,Direct,USA,Tablet,/product,0,1,153
+2025-01-24,U8460,S58015,Organic Search,India,Mobile,/home,1,0,542
+2025-01-24,U3236,S17518,Referral,Canada,Desktop,/product,0,0,294
+2025-01-24,U4777,S16839,Social,UK,Tablet,/home,0,1,364
+2025-01-25,U7347,S60275,Direct,Canada,Mobile,/blog,0,0,162
+2025-01-25,U1349,S75308,Referral,USA,Tablet,/checkout,0,1,473
+2025-01-25,U2257,S31298,Direct,Australia,Desktop,/blog,0,0,514
+2025-01-25,U1018,S95948,Direct,USA,Mobile,/checkout,0,0,541
+2025-01-25,U8900,S86483,Social,India,Mobile,/home,1,0,164
+2025-01-25,U1423,S86271,Direct,India,Tablet,/product,1,0,578
+2025-01-25,U8847,S99181,Paid Search,Australia,Desktop,/checkout,1,0,320
+2025-01-25,U6325,S88282,Organic Search,USA,Tablet,/home,1,0,134
+2025-01-26,U3939,S69130,Paid Search,Canada,Mobile,/checkout,1,0,48
+2025-01-26,U3588,S63843,Direct,Australia,Desktop,/blog,0,0,590
+2025-01-26,U6549,S89316,Organic Search,USA,Desktop,/checkout,0,1,568
+2025-01-26,U8147,S45537,Direct,Australia,Tablet,/blog,1,0,149
+2025-01-26,U6120,S87820,Referral,UK,Mobile,/home,1,1,246
+2025-01-26,U8894,S96341,Social,UK,Mobile,/blog,1,0,150
+2025-01-26,U7078,S55268,Social,Australia,Mobile,/blog,1,0,600
+2025-01-27,U4937,S68841,Paid Search,USA,Mobile,/product,0,0,517
+2025-01-27,U5708,S32630,Referral,UK,Mobile,/home,1,0,275
+2025-01-27,U7807,S68183,Direct,India,Mobile,/product,1,0,527
+2025-01-27,U8354,S47941,Direct,Australia,Tablet,/product,0,0,472
+2025-01-27,U2899,S47501,Paid Search,Australia,Mobile,/blog,1,0,49
+2025-01-27,U3444,S12490,Organic Search,UK,Tablet,/home,1,1,548
+2025-01-27,U2582,S58281,Organic Search,Canada,Desktop,/blog,0,0,291
+2025-01-27,U4995,S79013,Referral,Canada,Desktop,/blog,0,0,565
+2025-01-27,U3361,S34385,Paid Search,Canada,Tablet,/product,0,0,532
+2025-01-27,U3116,S20358,Direct,UK,Desktop,/checkout,1,0,219
+2025-01-27,U9214,S35318,Social,Canada,Desktop,/product,0,0,510
+2025-01-27,U5066,S29597,Organic Search,Canada,Desktop,/product,1,0,299
+2025-01-27,U5497,S75911,Referral,USA,Mobile,/blog,1,0,357
+2025-01-28,U6085,S27589,Paid Search,UK,Tablet,/product,1,0,49
+2025-01-28,U1841,S28035,Direct,Australia,Desktop,/product,1,0,349
+2025-01-28,U2503,S71814,Direct,Canada,Desktop,/checkout,0,0,188
+2025-01-28,U4986,S71918,Referral,Australia,Mobile,/checkout,1,0,57
+2025-01-28,U4929,S75513,Direct,Canada,Desktop,/checkout,0,0,395
+2025-01-28,U4475,S30885,Social,Australia,Mobile,/home,1,1,573
+2025-01-28,U1472,S66440,Social,Canada,Tablet,/checkout,1,0,238
+2025-01-28,U5425,S54791,Paid Search,Australia,Mobile,/home,1,1,468
+2025-01-28,U4335,S75038,Paid Search,India,Desktop,/blog,0,0,181
+2025-01-28,U4362,S75191,Social,Canada,Mobile,/checkout,0,0,75
+2025-01-28,U8155,S64172,Referral,Australia,Tablet,/product,1,0,46
+2025-01-28,U5232,S91885,Paid Search,India,Desktop,/home,0,0,376
+2025-01-28,U3535,S16731,Organic Search,UK,Tablet,/home,0,1,347
+2025-01-29,U4545,S47363,Referral,Australia,Desktop,/home,1,0,236
+2025-01-29,U3063,S50441,Direct,USA,Tablet,/product,0,0,350
+2025-01-29,U2527,S23447,Organic Search,UK,Mobile,/product,0,0,271
+2025-01-29,U2070,S28191,Social,USA,Desktop,/home,1,0,532
+2025-01-29,U9779,S23446,Referral,USA,Desktop,/home,1,0,562
+2025-01-29,U8613,S14947,Paid Search,India,Desktop,/blog,0,0,117
+2025-01-29,U2965,S55237,Direct,UK,Tablet,/checkout,0,0,490
+2025-01-29,U8941,S65640,Direct,India,Tablet,/home,0,0,356
+2025-01-30,U7070,S26059,Organic Search,India,Desktop,/blog,1,0,546
+2025-01-30,U1125,S45842,Direct,Canada,Desktop,/checkout,0,0,216
+2025-01-30,U8213,S95139,Paid Search,India,Mobile,/checkout,1,0,311
+2025-01-30,U6661,S19666,Referral,UK,Mobile,/home,1,0,58
+2025-01-30,U3950,S41029,Organic Search,Canada,Desktop,/product,0,1,354
+2025-01-30,U2697,S85821,Referral,UK,Mobile,/product,0,1,335
+2025-01-30,U2494,S27675,Referral,UK,Mobile,/blog,1,1,516
+2025-01-30,U6053,S74094,Direct,Canada,Mobile,/home,0,0,545
+2025-01-30,U6700,S69988,Paid Search,UK,Mobile,/home,0,0,244
+2025-01-30,U9165,S68447,Social,India,Mobile,/product,0,1,58
+2025-01-30,U8581,S34405,Social,USA,Mobile,/home,1,0,489
+2025-01-31,U2680,S59140,Organic Search,USA,Mobile,/home,0,0,63
+2025-01-31,U6772,S31581,Paid Search,UK,Mobile,/checkout,1,0,365
+2025-01-31,U6876,S90658,Organic Search,UK,Tablet,/home,0,0,203
+2025-01-31,U6655,S83149,Paid Search,UK,Tablet,/checkout,0,0,126
+2025-01-31,U2079,S49576,Referral,India,Desktop,/checkout,0,1,133
+2025-01-31,U8025,S25970,Referral,UK,Desktop,/product,0,0,161
+2025-01-31,U9548,S38074,Referral,USA,Tablet,/checkout,0,0,327
+2025-01-31,U7022,S92447,Social,Canada,Tablet,/checkout,0,0,554
+2025-01-31,U1845,S34486,Social,USA,Desktop,/home,1,0,503
+2025-01-31,U7180,S94562,Direct,Canada,Mobile,/home,1,0,144
+2025-01-31,U8749,S58623,Paid Search,India,Mobile,/home,0,0,350
+2025-01-31,U1100,S64890,Referral,Canada,Mobile,/product,0,0,466
+2025-01-31,U3578,S96799,Direct,India,Desktop,/blog,0,0,477
+2025-01-31,U5703,S53343,Direct,Canada,Mobile,/product,0,0,457
+2025-01-31,U7284,S67008,Social,UK,Mobile,/home,1,0,309
+2025-01-31,U7267,S82616,Direct,India,Desktop,/product,1,0,112
+2025-01-31,U7866,S27139,Direct,Australia,Tablet,/home,0,0,83
+2025-02-01,U2880,S97584,Paid Search,Australia,Mobile,/home,0,0,462
+2025-02-01,U8405,S82512,Direct,USA,Desktop,/product,0,0,526
+2025-02-01,U7511,S15958,Social,UK,Desktop,/home,0,0,238
+2025-02-01,U8381,S93719,Paid Search,UK,Desktop,/home,0,0,267
+2025-02-01,U8245,S53914,Social,Australia,Desktop,/home,0,0,439
+2025-02-02,U4986,S84766,Organic Search,India,Mobile,/blog,0,0,286
+2025-02-02,U7512,S44116,Direct,India,Desktop,/blog,0,1,516
+2025-02-02,U2233,S15399,Social,Australia,Desktop,/blog,0,0,536
+2025-02-02,U3165,S22245,Direct,India,Desktop,/product,0,0,80
+2025-02-02,U5901,S26426,Organic Search,USA,Mobile,/home,1,0,83
+2025-02-02,U7242,S75278,Organic Search,USA,Desktop,/home,1,0,223
+2025-02-02,U6869,S47453,Organic Search,India,Mobile,/blog,1,0,84
+2025-02-02,U8253,S41147,Direct,Australia,Desktop,/blog,1,1,58
+2025-02-02,U1258,S24089,Paid Search,Australia,Desktop,/checkout,1,0,85
+2025-02-02,U3902,S62034,Organic Search,Canada,Desktop,/product,1,0,371
+2025-02-02,U2864,S46569,Referral,USA,Desktop,/checkout,1,0,452
+2025-02-02,U2625,S65027,Paid Search,Canada,Tablet,/checkout,1,0,57
+2025-02-02,U2442,S43202,Direct,Australia,Mobile,/checkout,1,0,557
+2025-02-02,U9955,S78903,Organic Search,Canada,Tablet,/home,0,0,460
+2025-02-02,U5460,S58929,Direct,Canada,Desktop,/checkout,0,0,538
+2025-02-02,U1803,S26274,Organic Search,UK,Desktop,/home,0,1,519
+2025-02-03,U8138,S23178,Referral,Australia,Mobile,/product,1,0,244
+2025-02-03,U1977,S76496,Referral,Australia,Desktop,/home,1,0,354
+2025-02-03,U1878,S10688,Referral,USA,Mobile,/home,1,0,517
+2025-02-03,U8843,S22987,Referral,USA,Desktop,/product,0,0,198
+2025-02-03,U5465,S86106,Referral,USA,Mobile,/blog,1,0,121
+2025-02-03,U1992,S64805,Direct,UK,Mobile,/checkout,0,0,545
+2025-02-03,U4349,S47721,Social,USA,Tablet,/product,1,0,432
+2025-02-03,U1231,S13495,Social,India,Tablet,/product,0,0,470
+2025-02-04,U3885,S33627,Direct,Australia,Desktop,/product,1,0,447
+2025-02-04,U2816,S39473,Social,Canada,Tablet,/home,1,0,289
+2025-02-04,U3417,S41552,Direct,USA,Desktop,/blog,1,0,319
+2025-02-04,U5781,S88986,Direct,USA,Tablet,/product,1,0,281
+2025-02-04,U9595,S45755,Referral,USA,Desktop,/checkout,1,0,532
+2025-02-04,U7658,S90031,Referral,India,Tablet,/checkout,1,0,439
+2025-02-04,U1744,S51555,Social,Canada,Tablet,/blog,0,0,46
+2025-02-04,U5332,S37631,Referral,India,Mobile,/checkout,1,0,421
+2025-02-04,U1715,S99006,Organic Search,Canada,Tablet,/home,0,0,273
+2025-02-04,U5542,S86460,Social,Australia,Mobile,/blog,0,1,300
+2025-02-04,U5526,S15726,Social,India,Mobile,/home,0,1,155
+2025-02-04,U2118,S89007,Organic Search,USA,Mobile,/product,1,0,67
+2025-02-05,U3695,S30210,Direct,USA,Desktop,/home,1,0,406
+2025-02-05,U4115,S52291,Social,India,Mobile,/checkout,1,1,233
+2025-02-05,U7730,S50327,Referral,Canada,Mobile,/product,0,0,243
+2025-02-05,U7992,S49221,Referral,India,Tablet,/checkout,0,0,162
+2025-02-05,U6383,S38124,Paid Search,Australia,Tablet,/home,0,0,314
+2025-02-05,U1897,S83464,Organic Search,Australia,Tablet,/checkout,1,1,213
+2025-02-06,U8433,S15100,Referral,India,Tablet,/blog,0,1,433
+2025-02-06,U6764,S31241,Direct,Canada,Mobile,/checkout,1,1,99
+2025-02-06,U8195,S61177,Referral,UK,Desktop,/home,0,0,130
+2025-02-06,U4846,S69250,Referral,Canada,Tablet,/blog,0,0,85
+2025-02-06,U4033,S77621,Organic Search,India,Desktop,/blog,1,0,534
+2025-02-07,U4263,S71057,Paid Search,Australia,Tablet,/product,1,0,440
+2025-02-07,U6120,S90805,Social,USA,Desktop,/checkout,0,1,362
+2025-02-07,U8430,S90356,Paid Search,Canada,Tablet,/checkout,0,0,35
+2025-02-07,U6061,S20336,Direct,India,Desktop,/home,0,1,432
+2025-02-07,U2076,S28909,Organic Search,Australia,Mobile,/blog,1,0,108
+2025-02-07,U1341,S79604,Referral,Canada,Tablet,/blog,1,0,119
+2025-02-07,U1653,S41604,Referral,India,Mobile,/checkout,0,0,476
+2025-02-07,U7333,S11498,Referral,USA,Desktop,/product,1,0,340
+2025-02-07,U6352,S91922,Referral,Australia,Tablet,/checkout,1,0,503
+2025-02-08,U9564,S72580,Direct,Canada,Mobile,/blog,1,0,195
+2025-02-08,U9056,S33891,Social,USA,Mobile,/blog,0,0,573
+2025-02-08,U5059,S97720,Social,UK,Mobile,/product,1,0,429
+2025-02-08,U5505,S88966,Direct,USA,Desktop,/blog,0,0,540
+2025-02-08,U4485,S39824,Social,UK,Tablet,/home,1,1,472
+2025-02-08,U9889,S53506,Paid Search,UK,Mobile,/blog,1,1,248
+2025-02-08,U9807,S89516,Direct,India,Mobile,/product,0,0,463
+2025-02-08,U4990,S75373,Paid Search,UK,Mobile,/home,1,0,149
+2025-02-09,U9056,S68799,Organic Search,Australia,Mobile,/home,0,0,582
+2025-02-09,U4460,S85166,Direct,Canada,Tablet,/checkout,1,0,115
+2025-02-09,U2336,S81601,Direct,India,Mobile,/blog,0,0,467
+2025-02-09,U2395,S38266,Direct,USA,Tablet,/home,0,0,430
+2025-02-09,U5712,S72739,Social,UK,Mobile,/home,1,0,390
+2025-02-09,U2323,S54444,Social,India,Desktop,/home,0,0,568
+2025-02-09,U9619,S57964,Direct,UK,Desktop,/product,1,0,197
+2025-02-09,U8916,S77811,Paid Search,India,Mobile,/checkout,0,0,342
+2025-02-09,U2646,S97535,Organic Search,India,Tablet,/checkout,0,0,401
+2025-02-09,U8237,S85353,Direct,UK,Mobile,/blog,1,0,494
+2025-02-10,U6179,S11214,Organic Search,Canada,Mobile,/checkout,0,0,537
+2025-02-10,U7240,S75546,Paid Search,Australia,Tablet,/home,0,1,56
+2025-02-10,U8601,S34420,Paid Search,Australia,Desktop,/home,0,1,135
+2025-02-10,U2099,S74205,Organic Search,Canada,Tablet,/blog,1,0,102
+2025-02-10,U8827,S47601,Social,India,Tablet,/blog,0,0,529
+2025-02-10,U9502,S32949,Social,Canada,Tablet,/home,1,0,124
+2025-02-11,U8560,S96628,Paid Search,UK,Tablet,/home,1,1,146
+2025-02-11,U9196,S43612,Direct,India,Tablet,/product,1,0,474
+2025-02-11,U1422,S95755,Social,UK,Tablet,/product,0,0,184
+2025-02-11,U5938,S25974,Organic Search,UK,Mobile,/product,1,0,76
+2025-02-11,U8451,S91016,Paid Search,Canada,Mobile,/blog,1,0,241
+2025-02-11,U2627,S16632,Paid Search,USA,Mobile,/checkout,1,0,72
+2025-02-11,U6119,S44803,Referral,India,Mobile,/home,1,0,187
+2025-02-11,U8267,S61629,Paid Search,USA,Tablet,/blog,1,0,247
+2025-02-11,U6383,S69930,Social,Australia,Mobile,/product,0,0,470
+2025-02-12,U6039,S82633,Direct,USA,Mobile,/checkout,0,0,429
+2025-02-12,U8800,S40671,Referral,Canada,Tablet,/home,1,0,444
+2025-02-12,U9998,S58148,Referral,UK,Desktop,/product,1,1,184
+2025-02-12,U3473,S49110,Direct,India,Tablet,/blog,1,0,597
+2025-02-12,U6446,S18812,Referral,USA,Desktop,/checkout,1,0,173
+2025-02-12,U4954,S68222,Paid Search,India,Mobile,/product,1,0,309
+2025-02-12,U5835,S91851,Social,Canada,Mobile,/checkout,1,0,44
+2025-02-12,U6083,S30701,Paid Search,USA,Mobile,/blog,1,0,581
+2025-02-12,U6381,S50760,Referral,Australia,Desktop,/home,1,0,375
+2025-02-13,U3370,S56254,Social,Canada,Desktop,/checkout,1,0,559
+2025-02-13,U6464,S71186,Referral,Australia,Mobile,/home,1,1,296
+2025-02-13,U2215,S74738,Direct,India,Desktop,/home,1,0,570
+2025-02-13,U4630,S58213,Referral,Canada,Desktop,/home,0,0,140
+2025-02-13,U5689,S30056,Paid Search,Australia,Desktop,/home,1,0,296
+2025-02-13,U3317,S97528,Social,Australia,Mobile,/product,1,0,397
+2025-02-13,U7897,S62855,Referral,India,Desktop,/blog,1,0,296
+2025-02-14,U2622,S83616,Referral,India,Tablet,/checkout,1,0,512
+2025-02-14,U7636,S97796,Organic Search,USA,Mobile,/blog,0,0,339
+2025-02-14,U8432,S51853,Social,Canada,Desktop,/product,1,0,127
+2025-02-14,U6912,S39102,Organic Search,Australia,Mobile,/product,1,1,589
+2025-02-14,U9318,S57619,Direct,Australia,Tablet,/product,0,0,527
+2025-02-14,U5820,S35430,Referral,Australia,Tablet,/home,0,1,495
+2025-02-15,U4180,S29313,Referral,USA,Tablet,/checkout,1,0,585
+2025-02-15,U6023,S28140,Organic Search,India,Tablet,/checkout,0,0,213
+2025-02-15,U3222,S28830,Direct,UK,Desktop,/product,1,0,292
+2025-02-15,U3573,S24530,Social,USA,Mobile,/blog,1,0,383
+2025-02-15,U7580,S90090,Referral,USA,Tablet,/home,1,0,214
+2025-02-15,U8141,S92802,Organic Search,UK,Desktop,/home,0,1,98
+2025-02-15,U6928,S38947,Social,USA,Desktop,/blog,1,0,528
+2025-02-16,U4073,S67272,Referral,USA,Mobile,/home,0,0,474
+2025-02-16,U2695,S63148,Social,USA,Tablet,/blog,0,0,549
+2025-02-16,U4750,S27486,Direct,USA,Tablet,/checkout,1,0,324
+2025-02-16,U3112,S30934,Referral,Australia,Mobile,/blog,1,0,208
+2025-02-16,U4727,S22021,Referral,Canada,Tablet,/product,1,0,583
+2025-02-16,U1742,S30719,Organic Search,Canada,Mobile,/product,1,1,40
+2025-02-16,U4588,S31229,Referral,India,Mobile,/blog,0,0,318
+2025-02-17,U5530,S31012,Direct,Australia,Desktop,/checkout,1,0,539
+2025-02-17,U8692,S83619,Organic Search,Australia,Mobile,/home,0,1,354
+2025-02-17,U8046,S29521,Social,UK,Tablet,/checkout,1,1,113
+2025-02-17,U8690,S51770,Paid Search,India,Desktop,/blog,1,1,340
+2025-02-17,U7108,S10895,Referral,USA,Desktop,/home,1,1,118
+2025-02-17,U1282,S50562,Direct,Australia,Mobile,/home,1,0,315
+2025-02-17,U8205,S84443,Social,Canada,Desktop,/blog,0,0,327
+2025-02-17,U7843,S41363,Paid Search,Australia,Mobile,/home,1,0,340
+2025-02-17,U9095,S74930,Referral,India,Tablet,/checkout,1,0,38
+2025-02-17,U3001,S85718,Social,Australia,Tablet,/checkout,1,0,165
+2025-02-17,U6632,S75916,Referral,Canada,Tablet,/checkout,0,1,60
+2025-02-17,U4824,S84798,Paid Search,Canada,Mobile,/blog,1,0,581
+2025-02-18,U6062,S12482,Referral,Canada,Tablet,/blog,0,0,407
+2025-02-18,U7484,S82135,Organic Search,USA,Tablet,/checkout,1,0,476
+2025-02-18,U6931,S83638,Referral,UK,Mobile,/product,1,1,71
+2025-02-18,U6546,S44311,Direct,Canada,Desktop,/checkout,1,1,463
+2025-02-18,U6321,S39579,Direct,UK,Mobile,/product,1,0,158
+2025-02-18,U2166,S41531,Organic Search,Canada,Tablet,/blog,1,0,50
+2025-02-18,U8532,S45601,Social,Australia,Desktop,/product,1,0,205
+2025-02-18,U1126,S29198,Paid Search,Canada,Tablet,/product,1,0,301
+2025-02-19,U4697,S79176,Organic Search,USA,Tablet,/blog,1,0,391
+2025-02-19,U7951,S51553,Social,India,Tablet,/checkout,1,0,218
+2025-02-19,U4176,S94659,Referral,Australia,Tablet,/checkout,0,1,200
+2025-02-19,U5634,S44181,Referral,UK,Tablet,/checkout,1,0,524
+2025-02-20,U9692,S15276,Organic Search,USA,Desktop,/checkout,1,0,321
+2025-02-20,U6456,S72350,Social,USA,Mobile,/blog,1,0,338
+2025-02-20,U4817,S76249,Referral,USA,Mobile,/blog,0,0,399
+2025-02-20,U3785,S74752,Paid Search,UK,Mobile,/checkout,1,0,446
+2025-02-20,U7717,S75410,Referral,India,Mobile,/blog,0,0,576
+2025-02-20,U8569,S45811,Social,India,Tablet,/blog,0,1,508
+2025-02-20,U7532,S51750,Paid Search,India,Desktop,/product,0,0,367
+2025-02-20,U2213,S90654,Organic Search,Australia,Tablet,/checkout,1,0,511
+2025-02-20,U6654,S26545,Organic Search,USA,Mobile,/checkout,0,0,436
+2025-02-20,U2330,S18232,Paid Search,Australia,Tablet,/blog,0,0,468
+2025-02-20,U6751,S51116,Direct,Australia,Tablet,/product,0,1,474
+2025-02-20,U5106,S46877,Direct,Australia,Tablet,/product,1,1,198
+2025-02-21,U7018,S48038,Direct,USA,Desktop,/product,0,0,213
+2025-02-21,U8285,S42495,Direct,Canada,Tablet,/checkout,0,0,434
+2025-02-21,U6327,S62610,Direct,UK,Tablet,/blog,0,0,366
+2025-02-21,U1042,S99051,Referral,Australia,Desktop,/product,1,0,86
+2025-02-21,U9617,S42717,Paid Search,Australia,Mobile,/blog,1,0,448
+2025-02-21,U9327,S93816,Referral,Australia,Mobile,/home,1,0,59
+2025-02-21,U4770,S95979,Referral,USA,Tablet,/product,0,0,138
+2025-02-21,U7686,S51827,Referral,USA,Tablet,/home,0,0,76
+2025-02-22,U8682,S24064,Referral,USA,Tablet,/home,0,0,529
+2025-02-22,U7505,S36485,Direct,Australia,Desktop,/checkout,0,0,35
+2025-02-22,U5161,S90209,Social,USA,Desktop,/home,1,0,132
+2025-02-22,U2874,S78069,Organic Search,India,Mobile,/blog,1,1,187
+2025-02-22,U3815,S93616,Direct,India,Mobile,/checkout,1,0,168
+2025-02-22,U1307,S83664,Referral,USA,Tablet,/checkout,1,0,43
+2025-02-22,U6813,S33703,Paid Search,UK,Mobile,/home,1,0,233
+2025-02-22,U9624,S93717,Referral,USA,Desktop,/product,1,0,146
+2025-02-22,U9725,S67983,Referral,India,Desktop,/home,0,0,295
+2025-02-22,U1430,S41745,Direct,UK,Tablet,/home,0,0,517
+2025-02-23,U8957,S94319,Referral,Australia,Tablet,/home,1,0,108
+2025-02-23,U1502,S90147,Paid Search,USA,Mobile,/checkout,0,0,259
+2025-02-23,U9742,S90199,Paid Search,India,Desktop,/home,0,0,178
+2025-02-23,U4826,S89310,Referral,UK,Mobile,/product,0,0,538
+2025-02-23,U5720,S10205,Referral,Australia,Desktop,/checkout,0,0,147
+2025-02-23,U5022,S48770,Direct,India,Mobile,/blog,0,0,533
+2025-02-23,U1410,S49596,Organic Search,Canada,Desktop,/checkout,0,0,59
+2025-02-23,U1228,S95344,Direct,Canada,Mobile,/home,0,0,536
+2025-02-23,U6296,S35048,Direct,Canada,Mobile,/home,0,0,214
+2025-02-23,U2402,S41133,Direct,Canada,Mobile,/home,0,0,315
+2025-02-23,U6082,S71000,Organic Search,India,Mobile,/product,0,0,395
+2025-02-23,U4457,S91633,Organic Search,Canada,Tablet,/blog,0,0,419
+2025-02-23,U5377,S77251,Paid Search,UK,Tablet,/checkout,0,0,50
+2025-02-23,U5193,S14888,Organic Search,Canada,Tablet,/product,0,0,278
+2025-02-24,U3076,S57943,Organic Search,UK,Desktop,/home,1,0,511
+2025-02-24,U7560,S99285,Referral,USA,Tablet,/blog,0,0,522
+2025-02-24,U1710,S60639,Referral,UK,Tablet,/product,0,1,145
+2025-02-24,U5176,S54089,Paid Search,UK,Mobile,/home,0,0,79
+2025-02-24,U7984,S25572,Paid Search,Canada,Tablet,/product,0,0,202
+2025-02-24,U2862,S15930,Referral,Canada,Mobile,/checkout,0,0,508
+2025-02-24,U9331,S90560,Social,India,Tablet,/product,0,0,259
+2025-02-24,U6568,S63242,Direct,UK,Tablet,/product,1,0,73
+2025-02-24,U2902,S70875,Paid Search,UK,Desktop,/product,0,0,437
+2025-02-24,U3037,S71621,Direct,Canada,Mobile,/blog,1,0,530
+2025-02-25,U3240,S55353,Social,USA,Desktop,/product,0,0,454
+2025-02-25,U7325,S68188,Referral,Australia,Tablet,/product,1,0,429
+2025-02-25,U4612,S72888,Paid Search,UK,Tablet,/product,1,0,146
+2025-02-25,U2775,S81509,Organic Search,USA,Desktop,/product,0,0,214
+2025-02-25,U2398,S49294,Organic Search,Canada,Tablet,/blog,1,0,420
+2025-02-25,U9494,S62431,Paid Search,Australia,Mobile,/product,1,0,91
+2025-02-25,U2527,S72245,Social,USA,Desktop,/blog,1,0,124
+2025-02-25,U5458,S56437,Referral,Canada,Mobile,/product,1,1,332
+2025-02-26,U4912,S84349,Direct,UK,Mobile,/product,0,0,567
+2025-02-26,U9394,S42311,Paid Search,USA,Tablet,/home,0,0,465
+2025-02-26,U7785,S89963,Social,USA,Tablet,/blog,0,1,555
+2025-02-26,U9167,S60678,Social,India,Desktop,/product,1,0,235
+2025-02-26,U6576,S31697,Direct,UK,Tablet,/product,0,0,235
+2025-02-27,U1828,S77466,Social,Canada,Tablet,/blog,1,0,175
+2025-02-27,U7046,S70513,Referral,India,Mobile,/product,0,0,539
+2025-02-27,U6105,S78875,Organic Search,Canada,Tablet,/checkout,0,0,519
+2025-02-27,U5636,S68893,Social,Canada,Tablet,/checkout,0,0,546
+2025-02-27,U8030,S99224,Paid Search,India,Mobile,/product,1,0,427
+2025-02-27,U7232,S24573,Paid Search,Australia,Tablet,/product,1,0,358
+2025-02-27,U7248,S82260,Direct,USA,Mobile,/blog,0,0,143
+2025-02-27,U6295,S14910,Referral,Australia,Mobile,/checkout,1,1,455
+2025-02-27,U2315,S68493,Direct,Australia,Mobile,/product,0,0,282
+2025-02-27,U7302,S99143,Referral,USA,Desktop,/checkout,0,0,234
+2025-02-27,U5982,S93318,Referral,India,Desktop,/product,0,0,240
+2025-02-28,U2391,S51124,Organic Search,Australia,Desktop,/home,1,0,182
+2025-02-28,U7878,S37176,Referral,UK,Desktop,/product,1,0,115
+2025-02-28,U2180,S38047,Paid Search,UK,Tablet,/home,1,0,48
+2025-02-28,U3471,S33002,Social,India,Mobile,/product,0,0,382
+2025-02-28,U4241,S34551,Direct,India,Mobile,/home,0,0,68
+2025-02-28,U5658,S13694,Referral,UK,Mobile,/product,0,0,600
+2025-02-28,U6213,S68972,Paid Search,UK,Mobile,/home,1,0,155
+2025-02-28,U2494,S83783,Referral,Canada,Tablet,/blog,1,0,590
+2025-02-28,U2251,S95267,Social,Canada,Tablet,/product,1,0,181
+2025-02-28,U3842,S64773,Paid Search,UK,Mobile,/checkout,1,0,331
+2025-02-28,U5634,S30969,Direct,USA,Desktop,/product,1,0,115
+2025-03-01,U8368,S54185,Social,Canada,Mobile,/checkout,1,0,51
+2025-03-01,U5500,S69552,Organic Search,Australia,Tablet,/checkout,0,0,555
+2025-03-01,U7561,S62196,Social,India,Desktop,/blog,1,1,454
+2025-03-01,U4531,S35200,Referral,India,Tablet,/checkout,0,0,552
+2025-03-01,U3131,S98317,Direct,UK,Mobile,/blog,0,0,275
+2025-03-01,U2882,S91230,Organic Search,USA,Tablet,/home,1,0,234
+2025-03-01,U2501,S34881,Referral,USA,Desktop,/checkout,1,0,354
+2025-03-01,U3369,S90589,Paid Search,UK,Desktop,/checkout,1,1,193
+2025-03-01,U4122,S45986,Social,India,Mobile,/blog,0,0,169
+2025-03-02,U1251,S13396,Organic Search,UK,Mobile,/checkout,1,0,87
+2025-03-02,U1474,S81063,Referral,India,Tablet,/product,0,0,483
+2025-03-02,U5743,S41779,Organic Search,Canada,Desktop,/product,0,0,399
+2025-03-03,U8972,S47880,Referral,UK,Mobile,/blog,1,0,290
+2025-03-03,U5479,S31842,Social,Australia,Desktop,/home,1,0,505
+2025-03-03,U9864,S26074,Referral,UK,Mobile,/product,0,0,345
+2025-03-03,U9584,S28018,Referral,India,Desktop,/checkout,1,0,178
+2025-03-03,U8245,S99742,Organic Search,UK,Desktop,/product,0,1,127
+2025-03-03,U2713,S15741,Paid Search,Canada,Desktop,/checkout,0,0,546
+2025-03-03,U8486,S24869,Social,Canada,Tablet,/home,1,1,290
+2025-03-03,U2734,S53292,Referral,Australia,Desktop,/home,0,0,222
+2025-03-03,U4696,S20646,Social,USA,Tablet,/checkout,1,0,259
+2025-03-03,U2531,S48671,Direct,USA,Mobile,/home,0,0,262
+2025-03-04,U7818,S89807,Paid Search,India,Mobile,/blog,0,0,416
+2025-03-04,U6567,S67807,Referral,USA,Desktop,/checkout,0,0,220
+2025-03-04,U3564,S12154,Paid Search,Australia,Mobile,/blog,1,0,87
+2025-03-05,U1132,S17263,Direct,Canada,Desktop,/product,1,0,492
+2025-03-05,U7947,S99226,Social,UK,Tablet,/home,1,1,594
+2025-03-05,U9199,S43246,Social,USA,Desktop,/product,0,0,544
+2025-03-05,U9090,S56805,Referral,USA,Tablet,/product,1,0,200
+2025-03-05,U7209,S96760,Social,Canada,Tablet,/home,1,0,152
+2025-03-05,U1753,S48058,Referral,USA,Tablet,/checkout,1,0,427
+2025-03-05,U6072,S99925,Organic Search,USA,Tablet,/blog,0,0,62
+2025-03-05,U3306,S13718,Referral,Australia,Desktop,/checkout,0,0,151
+2025-03-05,U3067,S36090,Organic Search,India,Desktop,/blog,1,0,282
+2025-03-05,U6280,S92346,Paid Search,Australia,Mobile,/home,1,0,538
+2025-03-06,U9850,S16624,Paid Search,UK,Mobile,/blog,0,0,476
+2025-03-06,U8802,S16705,Organic Search,India,Tablet,/product,0,0,148
+2025-03-06,U2229,S80261,Social,India,Tablet,/home,0,0,389
+2025-03-06,U6873,S32818,Organic Search,Canada,Tablet,/checkout,0,0,338
+2025-03-06,U6793,S92478,Direct,Australia,Desktop,/home,0,0,196
+2025-03-06,U3522,S50173,Referral,Australia,Mobile,/home,0,0,226
+2025-03-06,U7105,S53416,Organic Search,Canada,Tablet,/checkout,0,0,212
+2025-03-07,U7163,S77984,Referral,UK,Tablet,/product,1,0,567
+2025-03-07,U5640,S49008,Social,India,Tablet,/checkout,1,0,393
+2025-03-07,U6927,S67637,Social,India,Tablet,/checkout,0,0,564
+2025-03-07,U5941,S69028,Organic Search,Australia,Mobile,/checkout,1,0,156
+2025-03-07,U8622,S62187,Direct,USA,Desktop,/checkout,0,0,97
+2025-03-08,U6153,S14799,Organic Search,UK,Desktop,/checkout,0,0,494
+2025-03-08,U6977,S93238,Referral,India,Mobile,/blog,0,0,51
+2025-03-08,U1659,S81567,Social,USA,Mobile,/product,1,1,334
+2025-03-08,U6314,S49315,Paid Search,India,Mobile,/checkout,1,0,38
+2025-03-08,U7965,S97080,Referral,Australia,Desktop,/product,1,0,501
+2025-03-08,U3549,S70249,Direct,USA,Desktop,/blog,0,0,337
+2025-03-09,U8753,S46932,Social,Canada,Desktop,/blog,0,0,266
+2025-03-09,U2169,S81313,Social,India,Tablet,/home,1,0,52
+2025-03-09,U9693,S52096,Social,USA,Mobile,/checkout,0,0,52
+2025-03-09,U4090,S60181,Organic Search,Australia,Mobile,/checkout,0,0,564
+2025-03-09,U6731,S25495,Paid Search,USA,Tablet,/home,0,0,297
+2025-03-09,U8538,S40518,Referral,Canada,Desktop,/home,0,0,44
+2025-03-09,U9042,S20696,Organic Search,UK,Tablet,/checkout,0,0,66
+2025-03-09,U2801,S88317,Referral,USA,Tablet,/checkout,0,0,533
+2025-03-09,U6403,S15492,Direct,Australia,Desktop,/home,0,0,473
+2025-03-09,U8504,S82070,Referral,Australia,Tablet,/blog,1,1,387
+2025-03-09,U7484,S66704,Organic Search,USA,Tablet,/home,1,0,450
+2025-03-09,U1986,S41252,Direct,USA,Desktop,/checkout,1,0,387
+2025-03-10,U2591,S78012,Referral,Canada,Tablet,/home,0,0,406
+2025-03-10,U8136,S28030,Referral,India,Tablet,/product,0,0,406
+2025-03-10,U6802,S72793,Referral,India,Tablet,/blog,0,0,577
+2025-03-10,U2911,S19564,Referral,Australia,Tablet,/product,0,1,499
+2025-03-10,U8905,S56077,Referral,Canada,Mobile,/home,0,0,476
+2025-03-10,U8110,S99381,Direct,UK,Tablet,/blog,0,0,423
+2025-03-10,U7622,S56789,Direct,USA,Desktop,/checkout,1,0,558
+2025-03-10,U6928,S16880,Paid Search,India,Mobile,/product,0,1,225
+2025-03-10,U3248,S98686,Social,UK,Tablet,/checkout,1,1,456
+2025-03-10,U6766,S81211,Organic Search,India,Tablet,/product,0,1,267
+2025-03-10,U9229,S58096,Referral,USA,Desktop,/home,0,0,139
+2025-03-10,U4475,S31266,Direct,UK,Desktop,/blog,0,0,402
+2025-03-10,U5415,S56176,Direct,India,Desktop,/product,0,0,78
+2025-03-11,U8242,S44650,Paid Search,Canada,Tablet,/product,0,0,76
+2025-03-11,U9697,S32103,Social,USA,Desktop,/home,0,0,296
+2025-03-11,U5835,S26406,Paid Search,USA,Mobile,/product,1,0,121
+2025-03-11,U7815,S31299,Direct,UK,Tablet,/product,1,0,74
+2025-03-11,U5986,S64476,Direct,USA,Desktop,/checkout,0,0,166
+2025-03-11,U4830,S47967,Social,Australia,Tablet,/blog,0,0,448
+2025-03-11,U6419,S64874,Organic Search,USA,Tablet,/checkout,0,0,84
+2025-03-11,U9922,S21221,Referral,Australia,Tablet,/blog,1,0,557
+2025-03-11,U1601,S81176,Organic Search,Canada,Desktop,/blog,1,0,441
+2025-03-11,U9282,S27961,Social,Canada,Desktop,/product,1,0,412
+2025-03-11,U8178,S20828,Social,USA,Mobile,/blog,0,0,450
+2025-03-11,U3492,S20077,Organic Search,USA,Tablet,/home,0,0,271
+2025-03-12,U3579,S79878,Social,India,Desktop,/blog,1,0,284
+2025-03-12,U4020,S29142,Direct,Australia,Desktop,/product,1,0,167
+2025-03-12,U6374,S73300,Paid Search,UK,Mobile,/blog,0,0,327
+2025-03-12,U6585,S52604,Direct,USA,Desktop,/checkout,0,0,509
+2025-03-12,U9017,S23917,Social,USA,Tablet,/home,1,1,392
+2025-03-12,U6188,S74382,Social,USA,Tablet,/home,0,0,516
+2025-03-12,U6003,S16258,Referral,UK,Desktop,/blog,1,0,405
+2025-03-12,U9098,S27176,Organic Search,UK,Desktop,/checkout,0,0,440
+2025-03-13,U5847,S87042,Paid Search,India,Tablet,/home,0,1,285
+2025-03-13,U7690,S14847,Organic Search,India,Desktop,/product,0,0,385
+2025-03-13,U1153,S50539,Organic Search,India,Tablet,/checkout,1,0,548
+2025-03-13,U2293,S57303,Direct,UK,Mobile,/home,0,0,310
+2025-03-13,U5978,S43544,Direct,India,Desktop,/blog,0,0,87
+2025-03-13,U8792,S98395,Direct,Australia,Mobile,/home,0,0,226
+2025-03-13,U6752,S21725,Referral,UK,Desktop,/product,0,0,485
+2025-03-13,U6553,S52987,Paid Search,UK,Desktop,/blog,1,0,305
+2025-03-13,U6461,S40972,Referral,UK,Tablet,/checkout,1,1,78
+2025-03-14,U1474,S85047,Direct,Australia,Mobile,/blog,0,0,463
+2025-03-14,U4993,S15551,Direct,Canada,Tablet,/blog,1,0,67
+2025-03-14,U8483,S56210,Referral,UK,Tablet,/product,1,0,236
+2025-03-14,U9408,S35513,Direct,UK,Mobile,/checkout,1,0,482
+2025-03-14,U7626,S86917,Referral,Canada,Mobile,/home,1,0,528
+2025-03-14,U3600,S52415,Social,India,Mobile,/checkout,1,0,242
+2025-03-14,U5118,S42768,Referral,UK,Desktop,/home,0,0,421
+2025-03-15,U2275,S27992,Direct,India,Desktop,/blog,0,1,518
+2025-03-15,U8199,S34219,Direct,UK,Desktop,/product,1,0,398
+2025-03-15,U4945,S85009,Paid Search,India,Tablet,/checkout,1,0,533
+2025-03-15,U1609,S67619,Paid Search,UK,Desktop,/product,1,0,510
+2025-03-15,U6304,S11071,Direct,USA,Desktop,/blog,1,1,182
+2025-03-15,U5906,S82089,Referral,Australia,Tablet,/checkout,1,0,272
+2025-03-15,U5183,S18617,Paid Search,USA,Mobile,/product,0,0,297
+2025-03-15,U5335,S69914,Direct,UK,Tablet,/product,0,1,129
+2025-03-15,U7132,S76494,Paid Search,India,Mobile,/product,1,0,319
+2025-03-15,U4404,S93748,Direct,Australia,Mobile,/blog,1,0,379
+2025-03-15,U2480,S21506,Direct,Canada,Desktop,/checkout,1,0,595
+2025-03-16,U6280,S20114,Direct,Canada,Tablet,/home,0,0,43
+2025-03-16,U5581,S67366,Direct,USA,Tablet,/home,0,0,443
+2025-03-16,U5719,S44959,Referral,USA,Mobile,/product,1,0,475
+2025-03-16,U2989,S20345,Social,Australia,Mobile,/product,1,0,95
+2025-03-16,U6543,S68554,Social,UK,Tablet,/blog,1,0,234
+2025-03-16,U6724,S17754,Paid Search,UK,Tablet,/product,0,1,186
+2025-03-17,U9153,S58353,Referral,USA,Mobile,/blog,1,0,512
+2025-03-17,U1858,S44664,Paid Search,Australia,Mobile,/product,0,0,66
+2025-03-17,U5632,S90584,Social,UK,Mobile,/checkout,0,1,375
+2025-03-17,U5334,S64600,Paid Search,Canada,Desktop,/checkout,0,0,363
+2025-03-17,U1815,S54869,Social,UK,Desktop,/checkout,1,0,565
+2025-03-17,U5128,S95679,Social,Canada,Tablet,/blog,0,0,244
+2025-03-17,U8708,S94252,Referral,USA,Mobile,/blog,1,0,261
+2025-03-17,U5000,S25907,Referral,Australia,Desktop,/checkout,1,0,245
+2025-03-18,U5210,S32439,Referral,UK,Desktop,/blog,1,0,204
+2025-03-18,U2443,S23133,Paid Search,Australia,Desktop,/home,0,0,144
+2025-03-18,U5135,S94790,Referral,India,Tablet,/blog,0,1,590
+2025-03-18,U6511,S54140,Organic Search,USA,Desktop,/blog,0,0,176
+2025-03-18,U7625,S98907,Paid Search,India,Tablet,/product,0,0,155
+2025-03-18,U2381,S77538,Organic Search,Canada,Mobile,/home,1,0,377
+2025-03-18,U1893,S59015,Paid Search,Canada,Tablet,/home,1,0,415
+2025-03-18,U2041,S62505,Social,Australia,Desktop,/checkout,0,0,476
+2025-03-18,U9266,S52982,Direct,UK,Mobile,/blog,0,0,509
+2025-03-18,U5102,S23587,Paid Search,Australia,Tablet,/product,1,0,107
+2025-03-18,U3500,S76809,Direct,India,Desktop,/blog,0,0,360
+2025-03-19,U7779,S28321,Paid Search,India,Desktop,/checkout,0,1,494
+2025-03-19,U8259,S98587,Organic Search,India,Desktop,/blog,1,0,78
+2025-03-19,U8222,S42847,Social,UK,Tablet,/blog,1,1,416
+2025-03-19,U5564,S59832,Direct,India,Mobile,/home,1,0,531
+2025-03-20,U4804,S82305,Organic Search,Australia,Tablet,/product,0,0,370
+2025-03-20,U2204,S58915,Organic Search,USA,Desktop,/checkout,0,0,34
+2025-03-20,U5583,S41685,Social,UK,Mobile,/checkout,1,0,35
+2025-03-20,U6881,S93859,Organic Search,India,Tablet,/product,0,1,191
+2025-03-20,U5438,S89254,Organic Search,India,Desktop,/home,1,0,57
+2025-03-20,U5712,S72205,Social,Canada,Desktop,/blog,0,0,321
+2025-03-20,U9307,S94972,Organic Search,Canada,Mobile,/checkout,0,1,536
+2025-03-20,U2868,S47649,Paid Search,Canada,Tablet,/blog,0,0,462
+2025-03-21,U5771,S28818,Direct,India,Tablet,/blog,0,0,116
+2025-03-21,U1224,S48504,Direct,Canada,Tablet,/checkout,1,0,194
+2025-03-21,U8434,S36174,Paid Search,India,Mobile,/blog,1,0,540
+2025-03-21,U6482,S53204,Referral,Australia,Desktop,/checkout,1,1,533
+2025-03-21,U9633,S37168,Paid Search,Canada,Mobile,/product,0,0,113
+2025-03-21,U2317,S55193,Paid Search,Canada,Desktop,/home,0,0,402
+2025-03-21,U5381,S14138,Paid Search,Australia,Tablet,/checkout,1,0,304
+2025-03-22,U8078,S96127,Referral,Canada,Desktop,/blog,1,1,236
+2025-03-22,U8216,S95191,Paid Search,Australia,Tablet,/checkout,0,0,533
+2025-03-22,U5786,S40903,Direct,UK,Desktop,/home,0,0,483
+2025-03-22,U2647,S77286,Referral,UK,Tablet,/home,0,1,297
+2025-03-22,U8532,S12389,Direct,UK,Mobile,/blog,0,0,484
+2025-03-22,U8043,S49124,Organic Search,India,Tablet,/blog,1,0,505
+2025-03-22,U8673,S83874,Organic Search,Australia,Desktop,/product,0,0,494
+2025-03-22,U5295,S13969,Referral,Canada,Mobile,/blog,1,0,319
+2025-03-22,U1842,S88238,Referral,USA,Tablet,/product,0,0,442
+2025-03-22,U7464,S44688,Organic Search,Australia,Mobile,/blog,1,0,324
+2025-03-23,U7171,S75866,Paid Search,Australia,Tablet,/checkout,0,0,95
+2025-03-23,U3129,S16377,Referral,India,Desktop,/blog,1,0,350
+2025-03-23,U9561,S65476,Referral,Canada,Mobile,/product,0,0,321
+2025-03-23,U5494,S61964,Paid Search,India,Tablet,/home,0,0,490
+2025-03-23,U3718,S76535,Referral,USA,Tablet,/home,0,0,416
+2025-03-23,U8316,S98878,Organic Search,Canada,Desktop,/checkout,0,0,446
+2025-03-23,U3399,S80143,Paid Search,Australia,Desktop,/home,1,1,490
+2025-03-23,U5949,S68979,Direct,Australia,Tablet,/home,1,0,33
+2025-03-24,U1546,S35729,Paid Search,India,Mobile,/blog,1,1,259
+2025-03-24,U3979,S59377,Paid Search,UK,Tablet,/blog,1,0,202
+2025-03-24,U1616,S45761,Referral,Canada,Tablet,/checkout,1,0,596
+2025-03-24,U2940,S81932,Organic Search,Canada,Tablet,/checkout,1,1,536
+2025-03-24,U1888,S58237,Referral,India,Desktop,/checkout,0,0,575
+2025-03-24,U8565,S76088,Social,Australia,Tablet,/home,1,0,462
+2025-03-24,U3347,S64127,Direct,India,Tablet,/home,1,0,71
+2025-03-24,U3434,S89635,Paid Search,Australia,Desktop,/blog,1,0,95
+2025-03-24,U3068,S79397,Paid Search,India,Tablet,/blog,1,0,177
+2025-03-24,U8770,S79774,Social,India,Mobile,/product,0,1,86
+2025-03-25,U6400,S64596,Social,Canada,Mobile,/checkout,1,0,121
+2025-03-25,U2958,S82684,Organic Search,USA,Desktop,/blog,1,0,108
+2025-03-25,U7929,S13492,Paid Search,USA,Mobile,/product,1,0,427
+2025-03-25,U7421,S50213,Organic Search,UK,Tablet,/checkout,1,0,192
+2025-03-25,U3419,S95498,Paid Search,India,Mobile,/blog,1,0,526
+2025-03-25,U4394,S21802,Paid Search,India,Desktop,/blog,0,0,541
+2025-03-25,U5722,S77552,Social,Australia,Mobile,/home,1,0,234
+2025-03-25,U8529,S21300,Paid Search,UK,Mobile,/home,0,0,194
+2025-03-25,U6277,S83116,Paid Search,Australia,Desktop,/checkout,1,1,214
+2025-03-25,U7798,S93560,Social,USA,Tablet,/checkout,0,1,210
+2025-03-25,U8994,S36237,Social,USA,Mobile,/checkout,1,0,406
+2025-03-25,U7807,S49691,Organic Search,Canada,Tablet,/checkout,0,0,233
+2025-03-26,U1996,S91689,Referral,USA,Tablet,/home,0,0,238
+2025-03-26,U9032,S22672,Referral,UK,Tablet,/product,1,1,309
+2025-03-26,U5952,S55820,Direct,USA,Tablet,/blog,1,0,62
+2025-03-26,U9984,S76731,Social,Australia,Tablet,/blog,1,0,126
+2025-03-26,U9920,S60351,Referral,Australia,Tablet,/product,0,1,296
+2025-03-26,U3531,S58567,Organic Search,USA,Tablet,/home,1,0,370
+2025-03-26,U4522,S69898,Organic Search,USA,Mobile,/blog,0,0,59
+2025-03-26,U6562,S63334,Organic Search,USA,Desktop,/checkout,0,0,225
+2025-03-26,U1861,S32699,Paid Search,Canada,Desktop,/checkout,0,0,160
+2025-03-26,U9337,S65851,Direct,USA,Desktop,/product,1,1,347
+2025-03-26,U2210,S63665,Paid Search,India,Desktop,/product,1,0,364
+2025-03-26,U2476,S45972,Direct,India,Mobile,/product,0,1,264
+2025-03-26,U4084,S48669,Paid Search,USA,Tablet,/product,0,0,195
+2025-03-26,U8484,S19720,Paid Search,Canada,Mobile,/blog,0,0,169
+2025-03-26,U7770,S26315,Social,Australia,Mobile,/checkout,1,1,304
+2025-03-27,U8398,S89463,Direct,UK,Mobile,/checkout,1,1,501
+2025-03-27,U3858,S74866,Social,USA,Mobile,/checkout,1,0,353
+2025-03-27,U9022,S28714,Organic Search,UK,Mobile,/product,0,0,335
+2025-03-27,U9313,S85711,Referral,India,Tablet,/checkout,0,0,532
+2025-03-27,U8075,S12180,Referral,Canada,Mobile,/checkout,0,0,438
+2025-03-27,U7751,S28202,Paid Search,USA,Mobile,/home,1,0,479
+2025-03-27,U8616,S39693,Paid Search,India,Desktop,/checkout,1,0,517
+2025-03-27,U6962,S42512,Direct,USA,Mobile,/product,1,0,319
+2025-03-27,U4630,S95575,Direct,USA,Desktop,/home,0,1,118
+2025-03-28,U3073,S16980,Direct,USA,Tablet,/blog,1,1,422
+2025-03-28,U5655,S44282,Paid Search,Canada,Mobile,/product,0,0,270
+2025-03-28,U9850,S62260,Referral,UK,Tablet,/product,0,0,90
+2025-03-28,U5136,S15020,Referral,UK,Tablet,/product,0,0,428
+2025-03-28,U2886,S54252,Organic Search,India,Desktop,/checkout,0,0,475
+2025-03-28,U3330,S78951,Paid Search,UK,Mobile,/home,0,0,510
+2025-03-28,U4792,S66261,Direct,Canada,Tablet,/blog,1,0,342
+2025-03-28,U1510,S46663,Paid Search,UK,Tablet,/blog,1,0,125
+2025-03-28,U3441,S57265,Social,UK,Tablet,/product,1,0,303
+2025-03-29,U7566,S36724,Referral,India,Mobile,/home,1,0,555
+2025-03-29,U5951,S48985,Organic Search,UK,Tablet,/blog,1,0,284
+2025-03-29,U1857,S44995,Referral,Canada,Tablet,/home,0,1,190
+2025-03-29,U9431,S16265,Referral,UK,Desktop,/product,0,0,221
+2025-03-29,U6582,S53947,Referral,Australia,Desktop,/product,0,0,471
+2025-03-29,U9149,S48070,Referral,Canada,Desktop,/blog,1,0,379
+2025-03-30,U7226,S47431,Social,Canada,Desktop,/home,1,0,401
+2025-03-30,U5477,S35006,Paid Search,India,Desktop,/product,1,0,462
+2025-03-30,U6129,S24316,Direct,Canada,Mobile,/home,0,0,501
+2025-03-30,U8988,S30218,Paid Search,India,Desktop,/product,1,0,96
+2025-03-30,U4130,S98652,Organic Search,USA,Desktop,/checkout,1,0,541
+2025-03-30,U2548,S85088,Organic Search,Canada,Tablet,/checkout,1,0,535
+2025-03-30,U4524,S28098,Paid Search,Australia,Tablet,/checkout,1,0,569
+2025-03-30,U5520,S30932,Organic Search,India,Desktop,/home,1,1,377
+2025-03-30,U9751,S64381,Organic Search,India,Desktop,/blog,0,0,151
+2025-03-30,U5831,S15938,Paid Search,Australia,Tablet,/home,1,0,154
+2025-03-30,U2013,S90079,Social,Canada,Desktop,/checkout,0,0,478
+2025-03-31,U3878,S47700,Paid Search,USA,Mobile,/blog,0,1,246
+2025-03-31,U8724,S94136,Paid Search,India,Tablet,/home,1,0,179
+2025-03-31,U1645,S47230,Referral,USA,Desktop,/home,0,1,216
+2025-03-31,U4629,S19637,Direct,Canada,Tablet,/checkout,1,0,534
+2025-03-31,U6091,S81496,Paid Search,USA,Desktop,/checkout,0,0,323
+2025-03-31,U2976,S94040,Organic Search,UK,Tablet,/home,1,1,186
